@@ -1,0 +1,4 @@
+handoff {'level': 'heavy'} | active vs late | +10 -0 =2 | delta +83.33 pp | 95% bootstrap [+58.33, +100.00] | 12 seed blocks
+handoff {'level': 'heavy'} | active vs fixed | +0 -1 =11 | delta -8.33 pp | 95% bootstrap [-25.00, +0.00] | 12 seed blocks
+handoff {'level': 'light'} | active vs late | +0 -1 =11 | delta -8.33 pp | 95% bootstrap [-25.00, +0.00] | 12 seed blocks
+handoff {'level': 'light'} | active vs fixed | +0 -0 =12 | delta +0.00 pp | 95% bootstrap [+0.00, +0.00] | 12 seed blocks
