@@ -1,0 +1,82 @@
+{
+  "seed": 7160,
+  "cut": true,
+  "open_read": 103.27889315011602,
+  "attempts": [
+    {
+      "t": 9.590000000000229,
+      "obs": [
+        1.8637690082013982,
+        1.8816133323017006
+      ],
+      "actual_mm": 1.8413162099089608,
+      "accept": false
+    },
+    {
+      "t": 13.020000000004421,
+      "obs": [
+        3.53301045734044,
+        3.527664037136942
+      ],
+      "actual_mm": 3.5215664378520084,
+      "accept": true
+    }
+  ],
+  "passed": 1,
+  "reason": "pass",
+  "post": [
+    3.523435003995676,
+    3.5173777363387266
+  ],
+  "score": {
+    "seed": 7160,
+    "family": "stress",
+    "mode": "fixed",
+    "variant": "ring",
+    "opening": 0,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 1,
+    "reason": "pass",
+    "gate": 1,
+    "held": 1,
+    "geometry": 1,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.5215664378520084,
+    "end_mm": 3.5019600094476635,
+    "deep_mm": 3.5021637279201157,
+    "min_mm": 3.5019600094476635,
+    "min_clearance_um": -1.1915236098918314,
+    "backslide_mm": 0.021837197519789076,
+    "max_angle_deg": 0.0008730013781952979,
+    "pressure_N": 0.21618823236750034,
+    "min_pull_N": 0.04999405539038322,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.3025102793165284,
+    "peak_grip_N": 1.8798683855220135,
+    "cover_work_mJ": 0.8008843515481223,
+    "spring_work_mJ": 0.0018049394744022913,
+    "damping_work_mJ": -0.7502137195518968,
+    "peak_torque_mNm": 2.093516624394993,
+    "arm_work_J": 3.583914985192597,
+    "jaw_roller_ms": 260,
+    "shoe_jaw_ms": 230,
+    "peak_asymmetry_N": 1.3025102793165284,
+    "peak_any_um": 44.16464012070965,
+    "peak_socket_um": 16.234157064964407,
+    "max_free_socket_um": 1.3886057235275677,
+    "min_dense_pressure_N": 0.21618800808174726,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 16.350000000007245,
+    "electric": "unmeasured"
+  },
+  "open_mJ": 0.25494884746633045,
+  "close_mJ": 0.545935504081792,
+  "sha256": "ef490eee064777d4b4d617a481acd21df03aa81e8e5b912ce0cae4957088e81d",
+  "protocol": "47316a7402bb89d6c651e9c6d80051a60c1f4220ac8eecfead4b6d6fc5a1b983"
+}

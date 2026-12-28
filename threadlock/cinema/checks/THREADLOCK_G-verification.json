@@ -1,0 +1,35 @@
+{
+  "frames": 768,
+  "decoded_unique_checksums": 768,
+  "width": 1920,
+  "height": 1080,
+  "seconds": 32,
+  "fps": 24,
+  "constant_pts_step": "1000 / 24000 s",
+  "codec": "H.264 High, yuv420p, BT.709",
+  "matching_video_stream_sha256": "4c9076828f05a242a66d56207ef525545c93f844a674fcc3f5025fe19cade878",
+  "source_unique_images": 768,
+  "original_png_rechecked": true,
+  "decoded_audio": {
+    "codec": "AAC stereo",
+    "rate": 48000,
+    "samples_per_channel": 1536000,
+    "integrated_LUFS": -21.4,
+    "true_peak_dBTP": -1.3
+  },
+  "minimum_gray_mean": 57.05270767211914,
+  "minimum_gray_std": 35.63785171508789,
+  "max_gray_MAD": 17.437847137451172,
+  "max_change_at_frame": 183,
+  "bytes": {
+    "THREADLOCK_G.mp4": 56417839,
+    "THREADLOCK_G_silent.mp4": 55378160
+  },
+  "sha256": {
+    "THREADLOCK_G.mp4": "c01667cea737ab6da1aa157df02ec3758b96452b55c960dc6e9ca0a467d38f9c",
+    "THREADLOCK_G_silent.mp4": "5bba960e5a8e135adae6ed6e303cc329ecc2b2b9e6eddc7662a3dc435df91333",
+    "THREADLOCK_G.blend": "6366fa3741aec5319d2b47a0319ed02e2a90f080566944e464f42c31b4d29aae",
+    "frames.csv": "a7f3f5e6d28ee515ff6788a3b0c3c878c0a721380e264c67080fe6f3669f3a8b",
+    "mechanics.wav": "2b5aa5b26c972fdea45249086d2f9b17c0d103e1201e1e1bfdc5b8abfb7dc743"
+  }
+}

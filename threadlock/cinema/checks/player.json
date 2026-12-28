@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "browser": "Offline Edge",
+  "checked": [
+    {
+      "width": 1440,
+      "height": 910,
+      "film": [
+        1920,
+        1080,
+        32
+      ],
+      "overflow": 0,
+      "offline": true,
+      "events": [
+        "play",
+        "pause",
+        "chapter",
+        "step_forward",
+        "step_back",
+        "measurement",
+        "mute",
+        "rate",
+        "fullscreen",
+        "last_frame"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "film": [
+        1920,
+        1080,
+        32
+      ],
+      "overflow": 0,
+      "offline": true,
+      "events": [
+        "play",
+        "pause",
+        "chapter",
+        "step_forward",
+        "step_back",
+        "measurement",
+        "mute",
+        "rate",
+        "fullscreen",
+        "last_frame"
+      ]
+    }
+  ]
+}

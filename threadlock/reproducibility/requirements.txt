@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.18.1
+mujoco==3.3.7
+Pillow==11.3.0
+# Regenerating the offline articles
+mistune==3.3.4
+matplotlib==3.10.6

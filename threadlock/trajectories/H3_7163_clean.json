@@ -1,0 +1,73 @@
+{
+  "seed": 7163,
+  "cut": false,
+  "open_read": 103.84645348506494,
+  "attempts": [
+    {
+      "t": 9.139999999999679,
+      "obs": [
+        3.5252350918607007,
+        3.5164767083099875
+      ],
+      "actual_mm": 3.512441098887209,
+      "accept": true
+    }
+  ],
+  "passed": 1,
+  "reason": "pass",
+  "post": [
+    3.4930995783102397,
+    3.493680126722534
+  ],
+  "score": {
+    "seed": 7163,
+    "family": "stress",
+    "mode": "fixed",
+    "variant": "ring",
+    "opening": 0,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 1,
+    "reason": "pass",
+    "gate": 1,
+    "held": 1,
+    "geometry": 1,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.512441098887209,
+    "end_mm": 3.499545395767481,
+    "deep_mm": 3.5023306268662373,
+    "min_mm": 3.499545395767481,
+    "min_clearance_um": -1.182357073260476,
+    "backslide_mm": 0.014537516713250653,
+    "max_angle_deg": 0.0008746990500036029,
+    "pressure_N": 0.21639362379882393,
+    "min_pull_N": 0.049994944845241876,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.5386926966419032,
+    "peak_grip_N": 1.879886877616921,
+    "cover_work_mJ": 0.8006523333265538,
+    "spring_work_mJ": 0.0019801562921977194,
+    "damping_work_mJ": -0.7563344655365127,
+    "peak_torque_mNm": 1.6882248853296202,
+    "arm_work_J": 3.547960679166881,
+    "jaw_roller_ms": 300,
+    "shoe_jaw_ms": 230,
+    "peak_asymmetry_N": 1.5386926966419032,
+    "peak_any_um": 80.34177204038548,
+    "peak_socket_um": 19.3774841479786,
+    "max_free_socket_um": 1.3679027101394547,
+    "min_dense_pressure_N": 0.21639255301297952,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 12.470000000003749,
+    "electric": "unmeasured"
+  },
+  "open_mJ": 0.25408688144608205,
+  "close_mJ": 0.5465654518804718,
+  "sha256": "b6a87afca87b52e7313dd0ab26ea48186d337b01924cbb4fefa417557d8f6200",
+  "protocol": "47316a7402bb89d6c651e9c6d80051a60c1f4220ac8eecfead4b6d6fc5a1b983"
+}

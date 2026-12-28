@@ -1,0 +1,324 @@
+{
+  "fit": [
+    {
+      "seed": 113,
+      "episodes": 6144,
+      "used_steps": 68136,
+      "max_gae_error": 2.384185791015625e-07,
+      "max_logp_error": 9.5367431640625e-07,
+      "smallest_actor_update_L2": 0.31245634143161183,
+      "mb_with_clipping": 735,
+      "frozen_bc": true
+    },
+    {
+      "seed": 317,
+      "episodes": 6144,
+      "used_steps": 68154,
+      "max_gae_error": 2.384185791015625e-07,
+      "max_logp_error": 9.5367431640625e-07,
+      "smallest_actor_update_L2": 0.2736413251415396,
+      "mb_with_clipping": 700,
+      "frozen_bc": true
+    },
+    {
+      "seed": 719,
+      "episodes": 6144,
+      "used_steps": 68473,
+      "max_gae_error": 2.384185791015625e-07,
+      "max_logp_error": 9.5367431640625e-07,
+      "smallest_actor_update_L2": 0.23510880639459833,
+      "mb_with_clipping": 687,
+      "frozen_bc": true
+    }
+  ],
+  "evaluation": [
+    {
+      "label": "iid",
+      "method": "bc_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "bc_317",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "bc_719",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "fine_fixed",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 4.440892098500626e-16
+    },
+    {
+      "label": "iid",
+      "method": "fine_ppo_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "fine_probe",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "fine_threshold",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 4.440892098500626e-16
+    },
+    {
+      "label": "iid",
+      "method": "fixed",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 4.440892098500626e-16
+    },
+    {
+      "label": "iid",
+      "method": "mask",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "ppo_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "ppo_317",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "ppo_719",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "probe",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "probe_rule",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "select",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "threshold",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "wait_equal",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "iid",
+      "method": "wm",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "bc_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "bc_317",
+      "n": 768,
+      "max_reward_error": 1.239776610262311e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "bc_719",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "fine_fixed",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "fine_ppo_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "fine_probe",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "fine_threshold",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "fixed",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 4.440892098500626e-16
+    },
+    {
+      "label": "shift",
+      "method": "mask",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "ppo_113",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "ppo_317",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "ppo_719",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "probe",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "probe_rule",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "select",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "threshold",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "wait_equal",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    },
+    {
+      "label": "shift",
+      "method": "wm",
+      "n": 768,
+      "max_reward_error": 1.3351440442121998e-07,
+      "scalar_cases": 7,
+      "max_scalar_depth_error_mm": 0.0
+    }
+  ]
+}

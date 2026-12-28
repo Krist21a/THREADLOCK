@@ -1,0 +1,16 @@
+{
+  "update": 8,
+  "bank": 14008,
+  "mean_reward": 0.3658854067325592,
+  "episodes": 192,
+  "live_steps": 2137,
+  "pass_rate": 0.65625,
+  "unsafe_rate": 0.03125,
+  "rejection_rate": 0.3125,
+  "actor": 0.0008413633590357171,
+  "critic": 0.41504839476611877,
+  "entropy": 0.09230196620855066,
+  "grad_norm": 0.32582371268007493,
+  "clip_fraction": 0.008748829597607255,
+  "approx_kl": 0.0005238096165258968
+}

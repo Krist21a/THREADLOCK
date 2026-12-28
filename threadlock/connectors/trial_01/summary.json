@@ -1,0 +1,288 @@
+{
+  "mujoco": "3.3.7",
+  "trials": [
+    {
+      "case": "rear_push",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.3214212434789278,
+      "tool_work_mJ": 0.014016365702015815,
+      "max_pen_um": 2.8615607877901663,
+      "contact_pairs": [
+        [
+          "cam",
+          "film"
+        ],
+        [
+          "rear_flap",
+          "roller"
+        ]
+      ],
+      "warnings": 0,
+      "max_open_deg": 90.0029054303653,
+      "min_open_deg": 0.7071372914720229,
+      "final_open_deg": 1.559610646349995,
+      "seated_offset_mm": 0.0006063639899871876,
+      "cam_peak_N": 0.8480228654513201,
+      "tail_cam_N": 0.04808917391571694,
+      "pass_gate": true
+    },
+    {
+      "case": "rear_park",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.0,
+      "tool_work_mJ": 0.0,
+      "max_pen_um": 0.0,
+      "contact_pairs": [],
+      "warnings": 0,
+      "max_open_deg": 90.0029054303653,
+      "min_open_deg": 90.0,
+      "final_open_deg": 90.00041850317213,
+      "seated_offset_mm": 0.0,
+      "cam_peak_N": 0.0,
+      "tail_cam_N": 0.0,
+      "pass_gate": false
+    },
+    {
+      "case": "rear_short",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.03540525792523191,
+      "tool_work_mJ": 0.008780186355005933,
+      "max_pen_um": 0.783445150532913,
+      "contact_pairs": [
+        [
+          "rear_flap",
+          "roller"
+        ]
+      ],
+      "warnings": 0,
+      "max_open_deg": 90.17417694779054,
+      "min_open_deg": 53.14789598086312,
+      "final_open_deg": 90.00041850317213,
+      "seated_offset_mm": 0.0,
+      "cam_peak_N": 0.0,
+      "tail_cam_N": 0.0,
+      "pass_gate": false
+    },
+    {
+      "case": "rear_no_spring",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.3225676678250126,
+      "tool_work_mJ": 0.009682513076519367,
+      "max_pen_um": 2.8115529598349944,
+      "contact_pairs": [
+        [
+          "cam",
+          "film"
+        ],
+        [
+          "rear_flap",
+          "roller"
+        ]
+      ],
+      "warnings": 0,
+      "max_open_deg": 90.0,
+      "min_open_deg": 0.723599707370326,
+      "final_open_deg": 2.293196296136159,
+      "seated_offset_mm": -0.0003049913084499854,
+      "cam_peak_N": 0.8160024248386237,
+      "tail_cam_N": 0.0,
+      "pass_gate": false
+    },
+    {
+      "case": "rear_push_fine",
+      "timestep_s": 2.5e-05,
+      "tool_peak_N": 0.3214203216711991,
+      "tool_work_mJ": 0.014018374865234284,
+      "max_pen_um": 2.8615616819686496,
+      "contact_pairs": [
+        [
+          "cam",
+          "film"
+        ],
+        [
+          "rear_flap",
+          "roller"
+        ]
+      ],
+      "warnings": 0,
+      "max_open_deg": 90.00148211843766,
+      "min_open_deg": 0.7071369970814914,
+      "final_open_deg": 1.5596106463498955,
+      "seated_offset_mm": 0.0006022328052684113,
+      "cam_peak_N": 0.848021562096905,
+      "tail_cam_N": 0.048089173915719194,
+      "pass_gate": true
+    },
+    {
+      "case": "snap_push",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.08483770006055849,
+      "tool_work_mJ": 0.07165016372667354,
+      "max_pen_um": 3.6174796769334847,
+      "contact_pairs": [
+        [
+          "ear-1",
+          "tip-1"
+        ],
+        [
+          "ear1",
+          "tip1"
+        ],
+        [
+          "film",
+          "ram"
+        ],
+        [
+          "film",
+          "stop"
+        ]
+      ],
+      "warnings": 0,
+      "max_depth_mm": 5.20051625833667,
+      "final_depth_mm": 5.113242902279572,
+      "left_lift_mm": 0.13871495812183918,
+      "right_lift_mm": 0.13871495812183918,
+      "left_peak_N": 0.050528866429385526,
+      "right_peak_N": 0.050528866429385526,
+      "pass_gate": true
+    },
+    {
+      "case": "snap_short",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.07676613341149492,
+      "tool_work_mJ": 0.04991984621020932,
+      "max_pen_um": 3.2343648413601835,
+      "contact_pairs": [
+        [
+          "ear-1",
+          "tip-1"
+        ],
+        [
+          "ear1",
+          "tip1"
+        ],
+        [
+          "film",
+          "ram"
+        ]
+      ],
+      "warnings": 0,
+      "max_depth_mm": 4.269972566987981,
+      "final_depth_mm": 3.869316646036829,
+      "left_lift_mm": 0.13784990762877564,
+      "right_lift_mm": 0.13784990762877564,
+      "left_peak_N": 0.049502218768408796,
+      "right_peak_N": 0.049502218768408796,
+      "pass_gate": false
+    },
+    {
+      "case": "snap_bypass",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.0726306243538961,
+      "tool_work_mJ": 0.04999549116024526,
+      "max_pen_um": 0.46529550123085556,
+      "contact_pairs": [
+        [
+          "film",
+          "ram"
+        ],
+        [
+          "film",
+          "stop"
+        ]
+      ],
+      "warnings": 0,
+      "max_depth_mm": 5.200516482639658,
+      "final_depth_mm": 3.1771428571429317,
+      "left_lift_mm": 0.0,
+      "right_lift_mm": 0.0,
+      "left_peak_N": 0.0,
+      "right_peak_N": 0.0,
+      "pass_gate": false
+    },
+    {
+      "case": "snap_one_side",
+      "timestep_s": 5e-05,
+      "tool_peak_N": 0.07263062435852588,
+      "tool_work_mJ": 0.060567266295785814,
+      "max_pen_um": 3.6303186886296213,
+      "contact_pairs": [
+        [
+          "ear-1",
+          "tip-1"
+        ],
+        [
+          "film",
+          "ram"
+        ],
+        [
+          "film",
+          "stop"
+        ]
+      ],
+      "warnings": 0,
+      "max_depth_mm": 5.200516420961849,
+      "final_depth_mm": 5.114389467674208,
+      "left_lift_mm": 0.13855532987417724,
+      "right_lift_mm": 0.0,
+      "left_peak_N": 0.052179242841683175,
+      "right_peak_N": 0.0,
+      "pass_gate": false
+    },
+    {
+      "case": "snap_push_fine",
+      "timestep_s": 2.5e-05,
+      "tool_peak_N": 0.084833739829539,
+      "tool_work_mJ": 0.07166938404078148,
+      "max_pen_um": 3.392383994476147,
+      "contact_pairs": [
+        [
+          "ear-1",
+          "tip-1"
+        ],
+        [
+          "ear1",
+          "tip1"
+        ],
+        [
+          "film",
+          "ram"
+        ],
+        [
+          "film",
+          "stop"
+        ]
+      ],
+      "warnings": 0,
+      "max_depth_mm": 5.200584029667321,
+      "final_depth_mm": 5.113283394803581,
+      "left_lift_mm": 0.13870351640393014,
+      "right_lift_mm": 0.13870351640393014,
+      "left_peak_N": 0.05053919676437857,
+      "right_peak_N": 0.05053919676437858,
+      "pass_gate": true
+    }
+  ],
+  "sha256": {
+    "rear_no_spring.npz": "f92ed6819d1a430c8b96bbff7f8f73d9ab793ae99eb437282cfdf7118d49f4b9",
+    "rear_no_spring.xml": "80603c6b69dc25054ebea5f251042f56105b6b417ff4ddd1dfb70439365a6246",
+    "rear_park.npz": "7a3214fc36aff8494e27e6c1028e0d9804be97200a0c57577877fb7562236aae",
+    "rear_park.xml": "6aed509f050fc6c4359a707159698ded8bc94bcaf94cdec5e6b93c5992764ef7",
+    "rear_push.npz": "3b8c679e3710e2f3702f229c2c8df93633704cf83f06cb24a79959fc86961661",
+    "rear_push.xml": "f27050b5a9783c6e51654b47ccd6feffcd66ae2f9cca58c2e39bb391b013bad5",
+    "rear_push_fine.npz": "072fc34c9b569fd7c01f43d3a6fd2dab149788b140445892fed2548bd221bbca",
+    "rear_push_fine.xml": "0760eb4691e4f6620929ef367c5152c4221688910e2296c222c609d4cc7d3ae4",
+    "rear_short.npz": "1fcf12f4e4a205a867f30c0914c1c5f741d25b7d7825894b133564cfed1b773c",
+    "rear_short.xml": "73f3229878a571ff5407d5f5475ae5136b7de8883ffb9ee6b99f8e13ce3c0c08",
+    "snap_bypass.npz": "8ea20861d4ac28c5b2c94bc0cff6aaecc2d947751f407e555ea74ac603df86b8",
+    "snap_bypass.xml": "b560070e887f6f47fcfea175e68cea7dff0b63ed487f88d8c566d2dcf47b6173",
+    "snap_one_side.npz": "d601dc4f6617412e954b9dee85e369e27b570a11d69ad7cca47fff97652ac72a",
+    "snap_one_side.xml": "90e828eb1b1cd6e58c158b78889dd6ecc8fec3f9f0d0d33441c058af9a53e8ae",
+    "snap_push.npz": "de82b2bf23e23a2016afd46ea09c192aeb0ad3fd30926b593a36b229da9991a5",
+    "snap_push.xml": "82802fa5a0693d4f2f65ea89244da877a3d2711b3a62e789474893bb85c3ca19",
+    "snap_push_fine.npz": "f8b68893f306eae6a7f8bfbe0a6c7fc1de1df124d35ecfe26b75ce2f4fd8c03d",
+    "snap_push_fine.xml": "7f7b0007b4f9c4d7ff8cb9e7a49fc2160ae9299682d7d91bb9a52b326cbc4a73",
+    "snap_short.npz": "61380a71a91cf4324707f9306f481cba85e14532dec5a7d879dafd9e5953af2d",
+    "snap_short.xml": "fec387b39b354cc865e30eb543f2ae13b9d140732df88c1c54059e560c1eaaa8"
+  }
+}

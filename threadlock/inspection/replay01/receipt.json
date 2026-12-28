@@ -1,0 +1,9 @@
+{
+  "lock": "02208905bd76ea103559f052092846deb4ad9cd954361cde7974510190ce7da8",
+  "files": {
+    "episodes.csv": "d7b1cfa67e01953ca18affcfd44693e4706488764fe356b5b0164621408d3f75",
+    "pairs.csv": "d0e5487c4ad76e7a7ed24c6bddeb669bf6d7bf9cfc239131645a39cecc689801",
+    "reads.csv": "1698eb4b3ae66efa78cec78be27028a95c0ad1de1a96703ff25ba07c08fe5006",
+    "summary.csv": "eea2a27454263eb1e398caa2b4fc7bc61b4a2c97b27e37b4cfd4fcc7082677ad"
+  }
+}

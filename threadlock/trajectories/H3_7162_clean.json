@@ -1,0 +1,73 @@
+{
+  "seed": 7162,
+  "cut": false,
+  "open_read": 103.68977548293965,
+  "attempts": [
+    {
+      "t": 9.139999999999679,
+      "obs": [
+        3.509221384989184,
+        3.50828494776494
+      ],
+      "actual_mm": 3.512237235459639,
+      "accept": true
+    }
+  ],
+  "passed": 1,
+  "reason": "pass",
+  "post": [
+    3.4911372034030226,
+    3.5120379285355536
+  ],
+  "score": {
+    "seed": 7162,
+    "family": "stress",
+    "mode": "fixed",
+    "variant": "ring",
+    "opening": 0,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 1,
+    "reason": "pass",
+    "gate": 1,
+    "held": 1,
+    "geometry": 1,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.512237235459639,
+    "end_mm": 3.50037111054316,
+    "deep_mm": 3.5063612601901886,
+    "min_mm": 3.50037111054316,
+    "min_clearance_um": -1.1198762296155684,
+    "backslide_mm": 0.014244386656758756,
+    "max_angle_deg": 0.0008698695699812363,
+    "pressure_N": 0.21625672478419958,
+    "min_pull_N": 0.04999287091996925,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.2367265986821023,
+    "peak_grip_N": 1.880095455750278,
+    "cover_work_mJ": 0.8008020255736872,
+    "spring_work_mJ": 0.0018969094581304437,
+    "damping_work_mJ": -0.7511155752092005,
+    "peak_torque_mNm": 1.682449488198373,
+    "arm_work_J": 3.5619827932219197,
+    "jaw_roller_ms": 280,
+    "shoe_jaw_ms": 230,
+    "peak_asymmetry_N": 1.2367265986821023,
+    "peak_any_um": 82.79864602768785,
+    "peak_socket_um": 10.321264382794189,
+    "max_free_socket_um": 3.7129227234108226,
+    "min_dense_pressure_N": 0.21625650091358004,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 12.470000000003749,
+    "electric": "unmeasured"
+  },
+  "open_mJ": 0.2552165805315279,
+  "close_mJ": 0.545585445042159,
+  "sha256": "6ab81d19494d5f40e6a433a17649461191218e36421d161b1aef8fa94e81e9e7",
+  "protocol": "47316a7402bb89d6c651e9c6d80051a60c1f4220ac8eecfead4b6d6fc5a1b983"
+}

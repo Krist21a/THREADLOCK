@@ -1,0 +1,73 @@
+{
+  "seed": 7161,
+  "cut": false,
+  "open_read": 104.02165158404651,
+  "attempts": [
+    {
+      "t": 9.139999999999679,
+      "obs": [
+        3.546641661627225,
+        3.4886156248781592
+      ],
+      "actual_mm": 3.512444680498203,
+      "accept": true
+    }
+  ],
+  "passed": 1,
+  "reason": "pass",
+  "post": [
+    3.502411581545701,
+    3.496808300324787
+  ],
+  "score": {
+    "seed": 7161,
+    "family": "stress",
+    "mode": "fixed",
+    "variant": "ring",
+    "opening": 0,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 1,
+    "reason": "pass",
+    "gate": 1,
+    "held": 1,
+    "geometry": 1,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.512444680498203,
+    "end_mm": 3.500221794493441,
+    "deep_mm": 3.502500265859049,
+    "min_mm": 3.500221794493441,
+    "min_clearance_um": -1.1476097254365936,
+    "backslide_mm": 0.013410502591640672,
+    "max_angle_deg": 0.0008739053639744335,
+    "pressure_N": 0.2162301990581982,
+    "min_pull_N": 0.049994118519026645,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.4099788909931354,
+    "peak_grip_N": 1.8798191887036875,
+    "cover_work_mJ": 0.8006955205902764,
+    "spring_work_mJ": 0.0019107935813046815,
+    "damping_work_mJ": -0.7593402994309995,
+    "peak_torque_mNm": 1.7100055195427981,
+    "arm_work_J": 3.5912185233086653,
+    "jaw_roller_ms": 280,
+    "shoe_jaw_ms": 220,
+    "peak_asymmetry_N": 1.4099788909931354,
+    "peak_any_um": 56.410616132001046,
+    "peak_socket_um": 20.82791106943877,
+    "max_free_socket_um": 1.4597816294217478,
+    "min_dense_pressure_N": 0.21622997327829518,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 12.470000000003749,
+    "electric": "unmeasured"
+  },
+  "open_mJ": 0.25606955653667857,
+  "close_mJ": 0.5446259640535978,
+  "sha256": "e0f3aba750cb4b61cdcca534969656af67385c317ad1256e5d52048370aeca39",
+  "protocol": "47316a7402bb89d6c651e9c6d80051a60c1f4220ac8eecfead4b6d6fc5a1b983"
+}

@@ -1,0 +1,9 @@
+{
+  "same_take_arrays": true,
+  "same_frames_csv": true,
+  "checks_equal": {
+    "replay.json": true,
+    "scene.json": true,
+    "geometry.csv": true
+  }
+}

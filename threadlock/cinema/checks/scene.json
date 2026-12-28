@@ -1,0 +1,37 @@
+{
+  "scene": "THREADLOCK_G.blend",
+  "engine": "CYCLES",
+  "samples": 14,
+  "denoising": "OPTIX",
+  "shutter": 0.30000001192092896,
+  "frames": 768,
+  "fps": 24,
+  "camera": "G  /  Single take",
+  "camera_objects": 1,
+  "bound_camera_cuts": 0,
+  "sequencer_strips": 0,
+  "first_last_step": [
+    0,
+    24940
+  ],
+  "field_width_mm": [
+    20.460210708609424,
+    1845.081041761853
+  ],
+  "n_bodies": 64,
+  "mesh_count": 1112,
+  "body_frame_pairs": 49152,
+  "max_error": {
+    "body_mm": 3.5836556820907695e-05,
+    "rotation_rad_approx": 9.78166006542223e-07,
+    "camera_mm": 0.00012574345433238518,
+    "lens_mm": 3.795130197659091e-06,
+    "focus_mm": 0.0001205661728818086,
+    "fixation_mm": 0.0010491419355077491
+  },
+  "closest_eye_to_mesh_mm": 6.217457294464111,
+  "closest_frame": 632,
+  "closest_group": "th_tip",
+  "camera_near_clip_mm": 0.07999999821186066,
+  "note": "Per-frame comparison of scene transformations with MuJoCo FK poses at shutter centre. Rigid evaluated display meshes at frame one; distance to surfaces at sample times only. Not a contact, subframe, physical lens or clearance certificate."
+}

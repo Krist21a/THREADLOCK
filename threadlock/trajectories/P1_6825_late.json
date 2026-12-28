@@ -1,0 +1,129 @@
+{
+  "score": {
+    "seed": 6825,
+    "family": "stress",
+    "mode": "late",
+    "variant": "relief",
+    "opening": 100,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 0,
+    "reason": "geometry",
+    "gate": 1,
+    "held": 1,
+    "geometry": 0,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.509284156497178,
+    "end_mm": 1.474407567777905,
+    "deep_mm": 1.502197212500986,
+    "min_mm": 1.474407545494466,
+    "min_clearance_um": -1.8548268329135476,
+    "backslide_mm": 2.034876611002712,
+    "max_angle_deg": 0.0008593138260170764,
+    "pressure_N": 0.2138148603200329,
+    "min_pull_N": 0.049995350129639585,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.0554125023738679,
+    "peak_grip_N": 1.8799233977262455,
+    "cover_work_mJ": 0.5441934944379901,
+    "spring_work_mJ": -0.08152899127963403,
+    "damping_work_mJ": -0.4264238358256382,
+    "peak_torque_mNm": 1.714357517907147,
+    "arm_work_J": 1.5126933424756313,
+    "jaw_roller_ms": 0,
+    "shoe_jaw_ms": 0,
+    "peak_asymmetry_N": 1.0554125023738679,
+    "peak_any_um": 52.90378408338509,
+    "peak_socket_um": 25.925707201488265,
+    "max_free_socket_um": 1.1420552083504747,
+    "min_dense_pressure_N": 0.21381486098391284,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 9.660000000000315,
+    "electric": "unmeasured"
+  },
+  "view": [
+    {
+      "view": 0,
+      "visible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "depth_mm": [
+        null,
+        null
+      ],
+      "observed_m": [
+        [
+          0.08550755947020715,
+          -0.006287871134120794,
+          0.10516918988414874
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          0.10499099354902586,
+          0.01892954970303659,
+          0.10429151272969472
+        ],
+        [
+          0.10502039650679224,
+          -0.01906752675340798,
+          0.10428822120516791
+        ]
+      ]
+    },
+    {
+      "view": 3,
+      "visible": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "depth_mm": [
+        null,
+        null
+      ],
+      "observed_m": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          0.085520586752508,
+          0.0061033046883749624,
+          0.1051832769930992
+        ],
+        [
+          0.1049934047382157,
+          0.018928403805154443,
+          0.10428995022803382
+        ],
+        [
+          0.10499403398344351,
+          -0.01907860435481418,
+          0.10426626395912554
+        ]
+      ]
+    },
+    {
+      "fused_mm": [
+        3.506223865550199,
+        3.5225079684262663
+      ]
+    }
+  ],
+  "sha256": "574d4853477932957907892b3678da1dc921b06caa55c534814dc9cffaffdebb",
+  "protocol": "894c7434cc1ac125e58a40705788e5dd4537e49668d6a83997dfb966e5ebd3c2"
+}

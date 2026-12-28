@@ -1,0 +1,52 @@
+{
+  "A_technical.mp4": {
+    "sha256": "3a7674038ecd072dd941db29c9a47eede075e29fd67408d961234d19128a3a56",
+    "csv_sha256": "c4f918d62784379c8e94add2eb29c2119635fcbb3326abadfce3223b17f8e678",
+    "decoded_frames": 723,
+    "duration_s": 224.58,
+    "max_pts_error_s": 0.0,
+    "trace_links": 737,
+    "resolution": "1920x1080",
+    "content": "H.264, no audio"
+  },
+  "B_highlights.mp4": {
+    "sha256": "6b2950ad831fda5ee4bdc371e2a6d7ee697d4cfb5f23cd77044f0e8fe2fb264d",
+    "csv_sha256": "acefc667848448c627c2fa649bbbf7a9e10bbe95084aad251d7d7f176d190d6c",
+    "decoded_frames": 352,
+    "duration_s": 87.6,
+    "max_pts_error_s": 0.0,
+    "trace_links": 351,
+    "resolution": "1920x1080",
+    "content": "H.264, no audio"
+  },
+  "C_replay.mp4": {
+    "sha256": "b62b8c7961a28b74486566d9322c6c0d2dec4318367a9bde61f396d64d8e7e15",
+    "csv_sha256": "951a49b0747ceac234a625dc7797dfc8813a5837cf94937268f4700dadd1c278",
+    "decoded_frames": 251,
+    "duration_s": 12.48,
+    "max_pts_error_s": 0.0,
+    "trace_links": 251,
+    "resolution": "1920x1080",
+    "content": "H.264, no audio"
+  },
+  "D_compare.mp4": {
+    "sha256": "5c3d83e215418a33973cf96991baa33ddc6c547fe53165bf830cb3bd517cc683",
+    "csv_sha256": "cbb398b9a2b7a2dede1e7f3a2744b39b5409f10433f3cbb74bfec9fe40899106",
+    "decoded_frames": 89,
+    "duration_s": 34.0,
+    "max_pts_error_s": 0.0,
+    "trace_links": 108,
+    "resolution": "1920x1080",
+    "content": "H.264, no audio"
+  },
+  "E_audit.mp4": {
+    "sha256": "e896f9f85223ade2e72a8b27a7abb749d34a68ddf4f87648230c6043f1fb8540",
+    "csv_sha256": "a9c00e67a03755551032ba3e02df69a38e8e1ee8979ad3865b16c279f74a7197",
+    "decoded_frames": 57,
+    "duration_s": 39.0,
+    "max_pts_error_s": 0.0,
+    "trace_links": 55,
+    "resolution": "1920x1080",
+    "content": "H.264, no audio"
+  }
+}

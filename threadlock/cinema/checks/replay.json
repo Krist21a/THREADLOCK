@@ -1,0 +1,19 @@
+{
+  "H02_sha256": "73e05963b7169cd95c3989fc8107cb87d6024614fdb990a3c535b0c66ef666df",
+  "source_steps": 24940,
+  "dt_s": 0.0005,
+  "checks": [
+    "qpos",
+    "qvel",
+    "angle_rad",
+    "tail_pull_N"
+  ],
+  "max_error": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "source_diagnostics": 1248,
+  "mujoco": "3.3.7"
+}

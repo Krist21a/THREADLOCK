@@ -1,0 +1,78 @@
+{
+  "observations": [
+    {
+      "trigger": "post_depth",
+      "t": 13.69000000000524,
+      "measured": [
+        1.8231863314499623,
+        1.850891462310285
+      ]
+    },
+    {
+      "reopen_deg": 105.07270391988826,
+      "t": 19.65999999999953
+    },
+    {
+      "reseat": [
+        3.5078520102061788,
+        3.512462956051621
+      ],
+      "t": 24.819999999987505
+    },
+    {
+      "final": [
+        3.486990986842631,
+        3.507441125619433
+      ],
+      "score": {
+        "seed": 51802,
+        "family": "base",
+        "mode": "repair",
+        "variant": "rework",
+        "opening": 0,
+        "dt": 0.0005,
+        "scale": 1.0,
+        "passed": 1,
+        "reason": "pass",
+        "gate": 1,
+        "held": 1,
+        "geometry": 1,
+        "lock": 1,
+        "released": 1,
+        "proof": 1,
+        "physical": 1,
+        "driven": 1,
+        "held_mm": 3.512647322217746,
+        "end_mm": 3.501327282067132,
+        "deep_mm": 3.5019409186001353,
+        "min_mm": 3.501327282067132,
+        "min_clearance_um": -1.167101721447128,
+        "backslide_mm": 0.014265528128651006,
+        "max_angle_deg": 0.0008736768050886706,
+        "pressure_N": 0.21620992858688032,
+        "min_pull_N": 0.04999432102533975,
+        "max_jaw_N": 0.0,
+        "peak_tool_N": 1.11444692979111,
+        "peak_grip_N": 0.7316001207194216,
+        "cover_work_mJ": 1.60118044512549,
+        "spring_work_mJ": 0.003951331734097015,
+        "damping_work_mJ": -1.5227218651927088,
+        "peak_torque_mNm": 1.7073898206635723,
+        "arm_work_J": 7.363191877038959,
+        "jaw_roller_ms": 300,
+        "shoe_jaw_ms": 220,
+        "peak_asymmetry_N": 1.11444692979111,
+        "peak_any_um": 23.404905358851916,
+        "peak_socket_um": 23.122718894499542,
+        "max_free_socket_um": 1.167101698021104,
+        "min_dense_pressure_N": 0.2162097030320821,
+        "robot_contacts": 0,
+        "max_limit": 0.0,
+        "seconds": 28.669999999978533,
+        "electric": "unmeasured"
+      }
+    }
+  ],
+  "collisions": {},
+  "sha256": "a890289a3072e61a6cdd4ed1e5024657bba46e540dccff5bb6f9c7cbc13b6063"
+}

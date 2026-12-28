@@ -1,0 +1,5 @@
+﻿method,coarse_pass,fine_pass,different_pass,different_unsafe,mean_abs_depth_shift_mm
+threshold,512,512,0,0,5.3026748155438355e-05
+probe,524,524,0,0,0.00011432876370408701
+ppo_113,538,538,0,0,1.774251720801194e-05
+fixed,540,540,0,0,0.0002346793520593421

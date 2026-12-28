@@ -8,3 +8,11 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+threadlock/tmp/
+threadlock/cinema/frames/
+threadlock/cinema/qstate.npy
+threadlock/cinema/*.encoding.mp4
+threadlock/cinema/*.mux.mp4
+*.blend1
+*.blend2

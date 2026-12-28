@@ -1,0 +1,8 @@
+{
+  "files": {
+    "lock.json": "485f5ec18fca864a31e5c6b6f4af2472833e770d24786f88325485bf96281732",
+    "errata.md": "45ccdb70225b23eb9cc7dcee01328ea683067d85bd990a051ffa4d824ae468ee",
+    "repair.py": "79abf6236fe3115f873abfce1cf131bd3dfdd9042bfac9403b9bbdaf48ecffb0"
+  },
+  "utc": "2026-12-28T02:21:14.494773+00:00"
+}

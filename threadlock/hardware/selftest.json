@@ -1,0 +1,35 @@
+{
+  "origin": "synthetic unit test; no device",
+  "clean": {
+    "scan_us": 450000,
+    "potential_opens": [],
+    "cross_paths": [],
+    "ambiguous": [],
+    "screen_only": true,
+    "needs_review": false
+  },
+  "faults": {
+    "scan_us": 450000,
+    "potential_opens": [
+      7
+    ],
+    "cross_paths": [
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "ambiguous": [
+      [
+        28,
+        28
+      ]
+    ],
+    "screen_only": true,
+    "needs_review": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "branches": 9,
+  "unique_prefixes": 3,
+  "steps_deduplicating_prefix": 58420,
+  "max_errors": {
+    "max_position": 0.0,
+    "max_velocity": 0.0,
+    "max_depth_err_mm": 1.9539925233402755e-14,
+    "max_channel_err_mm": 2.842170943040401e-14,
+    "max_pen_err_mm": 0.0,
+    "max_force_err_N": 0.0,
+    "max_grip_err_N": 0.0
+  },
+  "max_interarm_contacts": 0,
+  "max_robot_fixture_contacts": 0
+}

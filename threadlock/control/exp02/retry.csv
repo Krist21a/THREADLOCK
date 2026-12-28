@@ -1,0 +1,4 @@
+﻿ok,msg,iterations,old_norm,new_norm,max_primary_change_mm_s
+1,Optimization terminated successfully,9,10.658405223429916,3.170164637608551,4.551914400963142e-15
+1,Optimization terminated successfully,12,12.311646284513394,3.932859262437237,1.021405182655144e-14
+1,Optimization terminated successfully,12,11.22547441886631,3.164127500026544,6.217248937900877e-15

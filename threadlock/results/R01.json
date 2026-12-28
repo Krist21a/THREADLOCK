@@ -1,0 +1,75 @@
+{
+  "attempts": [
+    {
+      "t": 9.590000000000229,
+      "two_corners_mm": [
+        1.840230212456035,
+        1.8568149458149747
+      ],
+      "accept": false
+    },
+    {
+      "t": 13.020000000004421,
+      "two_corners_mm": [
+        3.537552174938398,
+        3.5126096178814095
+      ],
+      "accept": true
+    },
+    {
+      "t": 16.350000000007245,
+      "post_mm": [
+        3.4922618293404675,
+        3.480756446338983
+      ],
+      "score": {
+        "seed": 1,
+        "family": "base",
+        "mode": "repaired",
+        "variant": "ring",
+        "opening": 0,
+        "dt": 0.0005,
+        "scale": 1.0,
+        "passed": 1,
+        "reason": "pass",
+        "gate": 1,
+        "held": 1,
+        "geometry": 1,
+        "lock": 1,
+        "released": 1,
+        "proof": 1,
+        "physical": 1,
+        "driven": 1,
+        "held_mm": 3.5123467876222585,
+        "end_mm": 3.501424294700489,
+        "deep_mm": 3.5023581242676904,
+        "min_mm": 3.501424294700489,
+        "min_clearance_um": -1.1480821950812792,
+        "backslide_mm": 0.015174413393395536,
+        "max_angle_deg": 0.000872812649430356,
+        "pressure_N": 0.21622735681270816,
+        "min_pull_N": 0.049993932485459205,
+        "max_jaw_N": 0.0,
+        "peak_tool_N": 1.4756528631618315,
+        "peak_grip_N": 1.9368655387754972,
+        "cover_work_mJ": 0.8022892891921058,
+        "spring_work_mJ": 0.0019033660412560742,
+        "damping_work_mJ": -0.7573343571206517,
+        "peak_torque_mNm": 2.274687761901601,
+        "arm_work_J": 3.563643896196517,
+        "jaw_roller_ms": 310,
+        "shoe_jaw_ms": 230,
+        "peak_asymmetry_N": 1.4756528631618315,
+        "peak_any_um": 51.25510829375076,
+        "peak_socket_um": 21.37452938687823,
+        "max_free_socket_um": 1.378450033382792,
+        "min_dense_pressure_N": 0.21622712997442642,
+        "robot_contacts": 0,
+        "max_limit": 0.0,
+        "seconds": 16.350000000007245,
+        "electric": "unmeasured"
+      }
+    }
+  ],
+  "status": "depth_ok"
+}

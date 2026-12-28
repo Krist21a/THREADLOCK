@@ -1,0 +1,9 @@
+{
+  "script": "c830e0e34e88ab918eb268f853ecabf3fa2bc99626f7a73f47008e1ba7f24f81",
+  "base": "c83aa0824ad97b24ac455bdd50da040d6f7d6e727404f15552047cfbe3ac8aa1",
+  "rig": "4fe3770ab4623bf53122893c6f2b93ba10fe92817820e08ed7ea4b661e458539",
+  "opening": "54bedf00329ecff8366f13098ae9dbf810114075c68850cab89ed65fb45cf696",
+  "parameters": "6e7cee806249f648e0ca20a961bf4c00aa55f6c9234a27aa8c8b96517f3b1d74",
+  "numpy": "2.2.6",
+  "mujoco": "3.3.7"
+}

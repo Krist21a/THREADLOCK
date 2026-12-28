@@ -1,0 +1,43 @@
+{
+  "roller_N": 0.6126990003709338,
+  "grip_max_um": 23.419508727565667,
+  "servo_mf_error_um": 111.94852581839118,
+  "kin_rank": 9,
+  "fd_error_m_rad": 2.311150784639615e-10,
+  "rebuilt_roller_N": 0.6126990019270856,
+  "roller_error_N": 2.1371463246683264e-05,
+  "finger_force_error_N": 8.033810339203029e-08,
+  "arm_reaction_Nm": 0.28622265271498315,
+  "mf_reaction_Nm": 0.08518723955192001,
+  "index_thumb_direct_Nm": 0.0,
+  "actuator_mf_Nm": 0.5470813420179041,
+  "jac_min_rank": 9,
+  "loaded_frames": 31,
+  "dense_close_peak_N": 1.0340814675423189,
+  "peak_force_ratio_actual": 1.0000000000000002,
+  "source": "73e05963b7169cd95c3989fc8107cb87d6024614fdb990a3c535b0c66ef666df",
+  "code": "14c9b5cce17701adfcdf1a40ee4e91b67ea2e91cd9e9d882e7a391dc733a67fd",
+  "forces": [
+    {
+      "scale": 1,
+      "peak_err_mN": 1.611842723072756e-08,
+      "peak_err_mNm": 1.0882849208861544e-11,
+      "max_cone_use": 0.8510173634738993,
+      "exceeds_tol": 0
+    },
+    {
+      "scale": 0.5,
+      "peak_err_mN": 1.2475503460443657e-08,
+      "peak_err_mNm": 1.1325690744633425e-11,
+      "max_cone_use": 0.9999999999999999,
+      "exceeds_tol": 0
+    },
+    {
+      "scale": 0.25,
+      "peak_err_mN": 0.2297492179475437,
+      "peak_err_mNm": 0.005750259714010314,
+      "max_cone_use": 1.0000000000000002,
+      "exceeds_tol": 0
+    }
+  ]
+}

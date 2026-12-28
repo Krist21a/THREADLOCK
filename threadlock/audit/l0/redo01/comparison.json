@@ -1,0 +1,10 @@
+{
+  "branches": 72,
+  "same_sha256": 72,
+  "identical_arrays": 72,
+  "frames_including_shared_prefixes": 61080,
+  "total_arrays": 3024,
+  "max_dq": 0.0,
+  "max_dv": 0.0,
+  "max_pressure_diff_N": 0.0
+}

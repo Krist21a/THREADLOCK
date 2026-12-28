@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-28T02:01:08.517721+00:00",
+  "product": "https://www.hirose.com/en/product/p/CL0586-0556-5-55",
+  "terms": "https://www.hirose.com/corporate/en/terms/",
+  "local_step": {
+    "filename": "FH12A-30S-0.5SH(55)_CL05860556555_3dstep.zip",
+    "archive_sha256": "a0710671baf7b8bd419370318bc52dc9de13fdcb0393b4439b5a45f798c07c83",
+    "part_sha256": "254ea9bd5f76408893331513679b2fbd2969d84a5c688db939fb4a23a6fd0396",
+    "readme_sha256": "387c2ebca29849a6ef3703fcb1db49cba7703fb3536f9ac0841ccb7509b9e3bf",
+    "exported_at": "2007-03-16T17:42:17",
+    "unit": "mm",
+    "vertex_count": 1936,
+    "vertex_extent_xyz_mm": [
+      2.15,
+      7,
+      19.5
+    ],
+    "matches_10_part": true,
+    "license": "Read me.pdf. Simplified, personal noncommercial review only. Do not modify or redistribute."
+  },
+  "documents": {
+    "drawing_2d": {
+      "url": "https://www.hirose.com/en/product/p/CL0586-0556-5-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0556-5-55%2Fdocuments%2Fdrawing_2d%2Fcontent%3Flang%3DEN",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "spec_sheet": {
+      "url": "https://www.hirose.com/en/product/p/CL0586-0556-5-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0556-5-55%2Fdocuments%2Fspec_sheet%2Fcontent%3Flang%3DEN",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "product_series_catalog": {
+      "url": "https://www.hirose.com/en/product/series/FH12/documents?path=%2Fapi%2Fv1%2Fseries%2FFH12%2Fdocuments%2Fproduct_series_catalog%2Fcontent%3Flang%3DEN",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "model_3d_iges": {
+      "url": "https://www.hirose.com/en/product/p/CL0586-0556-5-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0556-5-55%2Fdocuments%2Fmodel_3d_iges%2Fcontent",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "model_3d_step": {
+      "url": "https://www.hirose.com/en/product/p/CL0586-0556-5-55/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0586-0556-5-55%2Fdocuments%2Fmodel_3d_step%2Fcontent",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+}

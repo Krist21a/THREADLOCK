@@ -1,0 +1,592 @@
+<mujoco model="THREADLOCK / contact transfer"><compiler angle="radian" autolimits="true" inertiafromgeom="auto" /><option timestep="0.0005" integrator="implicitfast" cone="elliptic" impratio="15" iterations="40" tolerance="1e-9" gravity="0 0 -9.81" /><visual><global offwidth="1920" offheight="1080" /><map znear=".002" zfar="20" shadowscale="1.5" /><headlight ambient=".45 .45 .48" diffuse=".55 .54 .55" specular=".18 .18 .18" /></visual><default>
+    <default class="panda">
+      <material specular="0.5" shininess="0.25" />
+      <joint armature="0.1" damping="1" axis="0 0 1" range="-2.8973 2.8973" />
+      <general dyntype="none" biastype="affine" ctrlrange="-2.8973 2.8973" forcerange="-87 87" />
+      <default class="finger">
+        <joint axis="0 1 0" type="slide" range="0 0.04" />
+      </default>
+
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom type="mesh" group="3" conaffinity="63" />
+        <default class="fingertip_pad_collision_1">
+          <geom type="box" size="0.0085 0.004 0.0085" pos="0 0.0055 0.0445" />
+        </default>
+        <default class="fingertip_pad_collision_2">
+          <geom type="box" size="0.003 0.002 0.003" pos="0.0055 0.002 0.05" />
+        </default>
+        <default class="fingertip_pad_collision_3">
+          <geom type="box" size="0.003 0.002 0.003" pos="-0.0055 0.002 0.05" />
+        </default>
+        <default class="fingertip_pad_collision_4">
+          <geom type="box" size="0.003 0.002 0.0035" pos="0.0055 0.002 0.0395" />
+        </default>
+        <default class="fingertip_pad_collision_5">
+          <geom type="box" size="0.003 0.002 0.0035" pos="-0.0055 0.002 0.0395" />
+        </default>
+      </default>
+    </default>
+  <default class="al_allegro_right">
+      <joint axis="0 1 0" damping=".30" armature=".00016" />
+      <position kp="125" forcerange="-.7 .7" />
+      <geom density="1489.537053871515" />
+
+      <default class="al_visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" material="al_black" />
+        <default class="al_palm_visual">
+          <geom mesh="base_link" />
+        </default>
+        <default class="al_base_visual">
+          <geom mesh="link_0.0" />
+        </default>
+        <default class="al_proximal_visual">
+          <geom mesh="link_1.0" />
+        </default>
+        <default class="al_medial_visual">
+          <geom mesh="link_2.0" />
+        </default>
+        <default class="al_distal_visual">
+          <geom mesh="link_3.0" />
+        </default>
+        <default class="al_fingertip_visual">
+          <geom pos="0 0 0.0267" material="al_white" mesh="link_3.0_tip" />
+        </default>
+        <default class="al_thumbtip_visual">
+          <geom pos="0 0 0.0423" material="al_white" mesh="link_15.0_tip" />
+        </default>
+      </default>
+
+      <default class="al_collision">
+        <geom group="3" type="box" mass="0" contype="32" conaffinity="63" />
+        <default class="al_palm_collision">
+          <geom size="0.0204 0.0565 0.0475" pos="-0.0093 0 -0.0475" />
+        </default>
+        <default class="al_base_collision">
+          <geom size="0.0098 0.01375 0.0082" pos="0 0 0.0082" />
+          <default class="al_thumb_base_collision">
+            <geom size="0.0179 0.017 0.02275" pos="-0.0179 0.009 0.0145" />
+          </default>
+        </default>
+        <default class="al_proximal_collision">
+          <geom size="0.0098 0.01375 0.027" pos="0 0 0.027" />
+          <default class="al_thumb_proximal_collision">
+            <geom size="0.0098 0.01375 0.00885" pos="0 0 0.00885" />
+          </default>
+        </default>
+        <default class="al_medial_collision">
+          <geom size="0.0098 0.01375 0.0192" pos="0 0 0.0192" />
+          <default class="al_thumb_medial_collision">
+            <geom size="0.0098 0.01375 0.0257" pos="0 0 0.0257" />
+          </default>
+        </default>
+        <default class="al_distal_collision">
+          <geom size="0.0098 0.01375 0.008" pos="0 0 0.008" />
+          <default class="al_thumb_distal_collision">
+            <geom size="0.0098 0.01375 0.0157" pos="0 0 0.0157" />
+          </default>
+        </default>
+        <default class="al_fingertip_collision">
+          <geom type="capsule" size="0.012 0.01" pos="0 0 0.019" />
+          <default class="al_thumbtip_collision">
+            <geom type="capsule" size="0.012 0.008" pos="0 0 0.035" />
+          </default>
+        </default>
+      </default>
+
+      <default class="al_base">
+        <joint axis="0 0 1" range="-0.47 0.47" />
+        <position ctrlrange="-0.47 0.47" />
+      </default>
+      <default class="al_proximal">
+        <joint range="-0.196 1.61" />
+        <position ctrlrange="-0.196 1.61" />
+      </default>
+      <default class="al_medial">
+        <joint range="-0.174 1.709" />
+        <position ctrlrange="-0.174 1.709" />
+      </default>
+      <default class="al_distal">
+        <joint range="-0.227 1.618" />
+        <position ctrlrange="-0.227 1.618" />
+      </default>
+      <default class="al_thumb_base">
+        <joint axis="-1 0 0" range="0.263 1.396" />
+        <position ctrlrange="0.263 1.396" />
+      </default>
+      <default class="al_thumb_proximal">
+        <joint axis="0 0 1" range="-0.105 1.163" />
+        <position ctrlrange="-0.105 1.163" />
+      </default>
+      <default class="al_thumb_medial">
+        <joint range="-0.189 1.644" />
+        <position ctrlrange="-0.189 1.644" />
+      </default>
+      <default class="al_thumb_distal">
+        <joint range="-0.162 1.719" />
+        <position ctrlrange="-0.162 1.719" />
+      </default>
+    </default>
+  </default>
+
+  <asset>
+    <material class="panda" name="white" rgba="1 1 1 1" />
+    <material class="panda" name="off_white" rgba="0.901961 0.921569 0.929412 1" />
+    <material class="panda" name="black" rgba="0.25 0.25 0.25 1" />
+    <material class="panda" name="green" rgba="0 1 0 1" />
+    <material class="panda" name="light_blue" rgba="0.039216 0.541176 0.780392 1" />
+
+    
+    <mesh name="link0_c" file="link0.stl" />
+    <mesh name="link1_c" file="link1.stl" />
+    <mesh name="link2_c" file="link2.stl" />
+    <mesh name="link3_c" file="link3.stl" />
+    <mesh name="link4_c" file="link4.stl" />
+    <mesh name="link5_c0" file="link5_collision_0.obj" />
+    <mesh name="link5_c1" file="link5_collision_1.obj" />
+    <mesh name="link5_c2" file="link5_collision_2.obj" />
+    <mesh name="link6_c" file="link6.stl" />
+    <mesh name="link7_c" file="link7.stl" />
+    <mesh name="hand_c" file="hand.stl" />
+
+    
+    <mesh file="link0_0.obj" />
+    <mesh file="link0_1.obj" />
+    <mesh file="link0_2.obj" />
+    <mesh file="link0_3.obj" />
+    <mesh file="link0_4.obj" />
+    <mesh file="link0_5.obj" />
+    <mesh file="link0_7.obj" />
+    <mesh file="link0_8.obj" />
+    <mesh file="link0_9.obj" />
+    <mesh file="link0_10.obj" />
+    <mesh file="link0_11.obj" />
+    <mesh file="link1.obj" />
+    <mesh file="link2.obj" />
+    <mesh file="link3_0.obj" />
+    <mesh file="link3_1.obj" />
+    <mesh file="link3_2.obj" />
+    <mesh file="link3_3.obj" />
+    <mesh file="link4_0.obj" />
+    <mesh file="link4_1.obj" />
+    <mesh file="link4_2.obj" />
+    <mesh file="link4_3.obj" />
+    <mesh file="link5_0.obj" />
+    <mesh file="link5_1.obj" />
+    <mesh file="link5_2.obj" />
+    <mesh file="link6_0.obj" />
+    <mesh file="link6_1.obj" />
+    <mesh file="link6_2.obj" />
+    <mesh file="link6_3.obj" />
+    <mesh file="link6_4.obj" />
+    <mesh file="link6_5.obj" />
+    <mesh file="link6_6.obj" />
+    <mesh file="link6_7.obj" />
+    <mesh file="link6_8.obj" />
+    <mesh file="link6_9.obj" />
+    <mesh file="link6_10.obj" />
+    <mesh file="link6_11.obj" />
+    <mesh file="link6_12.obj" />
+    <mesh file="link6_13.obj" />
+    <mesh file="link6_14.obj" />
+    <mesh file="link6_15.obj" />
+    <mesh file="link6_16.obj" />
+    <mesh file="link7_0.obj" />
+    <mesh file="link7_1.obj" />
+    <mesh file="link7_2.obj" />
+    <mesh file="link7_3.obj" />
+    <mesh file="link7_4.obj" />
+    <mesh file="link7_5.obj" />
+    <mesh file="link7_6.obj" />
+    <mesh file="link7_7.obj" />
+    <mesh file="hand_0.obj" />
+    <mesh file="hand_1.obj" />
+    <mesh file="hand_2.obj" />
+    <mesh file="hand_3.obj" />
+    <mesh file="hand_4.obj" />
+    <mesh file="finger_0.obj" />
+    <mesh file="finger_1.obj" />
+  <material name="al_black" rgba="0.2 0.2 0.2 1" />
+    <material name="al_white" rgba="0.9 0.9 0.9 1" />
+
+    <mesh file="base_link.stl" />
+    <mesh file="link_0.0.stl" />
+    <mesh file="link_1.0.stl" />
+    <mesh file="link_2.0.stl" />
+    <mesh file="link_3.0.stl" />
+    <mesh file="link_3.0_tip.stl" />
+    <mesh file="link_12.0_right.stl" />
+    <mesh file="link_13.0.stl" />
+    <mesh file="link_14.0.stl" />
+    <mesh file="link_15.0.stl" />
+    <mesh file="link_15.0_tip.stl" />
+  </asset>
+
+  <worldbody><light pos="-.4 -.1 1.7" dir=".15 .1 -1" directional="true" diffuse=".55 .53 .55" castshadow="true" /><light pos=".5 .8 .8" dir="-.4 -.8 -.7" directional="true" diffuse=".24 .22 .31" castshadow="false" /><body name="support_link0" childclass="panda" gravcomp="1" pos="-0.31 -0.47 0" quat="0.707106781187 0 0 0.707106781187">
+      <inertial mass="0.629769" pos="-0.041018 -0.00014 0.049974" fullinertia="0.00315 0.00388 0.004285 8.2904e-7 0.00015 8.2299e-6" />
+      <geom mesh="link0_0" material="off_white" class="visual" />
+      <geom mesh="link0_1" material="black" class="visual" />
+      <geom mesh="link0_2" material="off_white" class="visual" />
+      <geom mesh="link0_3" material="black" class="visual" />
+      <geom mesh="link0_4" material="off_white" class="visual" />
+      <geom mesh="link0_5" material="black" class="visual" />
+      <geom mesh="link0_7" material="white" class="visual" />
+      <geom mesh="link0_8" material="white" class="visual" />
+      <geom mesh="link0_9" material="black" class="visual" />
+      <geom mesh="link0_10" material="off_white" class="visual" />
+      <geom mesh="link0_11" material="white" class="visual" />
+      <geom mesh="link0_c" class="collision" />
+      <body name="support_link1" pos="0 0 0.333" gravcomp="1">
+        <inertial mass="4.970684" pos="0.003875 0.002081 -0.04762" fullinertia="0.70337 0.70661 0.0091170 -0.00013900 0.0067720 0.019169" />
+        <joint name="support_joint1" />
+        <geom material="white" mesh="link1" class="visual" />
+        <geom mesh="link1_c" class="collision" />
+        <body name="support_link2" quat="1 -1 0 0" gravcomp="1">
+          <inertial mass="0.646926" pos="-0.003141 -0.02872 0.003495" fullinertia="0.0079620 2.8110e-2 2.5995e-2 -3.925e-3 1.0254e-2 7.04e-4" />
+          <joint name="support_joint2" range="-1.7628 1.7628" />
+          <geom material="white" mesh="link2" class="visual" />
+          <geom mesh="link2_c" class="collision" />
+          <body name="support_link3" pos="0 -0.316 0" quat="1 1 0 0" gravcomp="1">
+            <joint name="support_joint3" />
+            <inertial mass="3.228604" pos="2.7518e-2 3.9252e-2 -6.6502e-2" fullinertia="3.7242e-2 3.6155e-2 1.083e-2 -4.761e-3 -1.1396e-2 -1.2805e-2" />
+            <geom mesh="link3_0" material="white" class="visual" />
+            <geom mesh="link3_1" material="white" class="visual" />
+            <geom mesh="link3_2" material="white" class="visual" />
+            <geom mesh="link3_3" material="black" class="visual" />
+            <geom mesh="link3_c" class="collision" />
+            <body name="support_link4" pos="0.0825 0 0" quat="1 1 0 0" gravcomp="1">
+              <inertial mass="3.587895" pos="-5.317e-2 1.04419e-1 2.7454e-2" fullinertia="2.5853e-2 1.9552e-2 2.8323e-2 7.796e-3 -1.332e-3 8.641e-3" />
+              <joint name="support_joint4" range="-3.0718 -0.0698" />
+              <geom mesh="link4_0" material="white" class="visual" />
+              <geom mesh="link4_1" material="white" class="visual" />
+              <geom mesh="link4_2" material="black" class="visual" />
+              <geom mesh="link4_3" material="white" class="visual" />
+              <geom mesh="link4_c" class="collision" />
+              <body name="support_link5" pos="-0.0825 0.384 0" quat="1 -1 0 0" gravcomp="1">
+                <inertial mass="1.225946" pos="-1.1953e-2 4.1065e-2 -3.8437e-2" fullinertia="3.5549e-2 2.9474e-2 8.627e-3 -2.117e-3 -4.037e-3 2.29e-4" />
+                <joint name="support_joint5" />
+                <geom mesh="link5_0" material="black" class="visual" />
+                <geom mesh="link5_1" material="white" class="visual" />
+                <geom mesh="link5_2" material="white" class="visual" />
+                <geom mesh="link5_c0" class="collision" />
+                <geom mesh="link5_c1" class="collision" />
+                <geom mesh="link5_c2" class="collision" />
+                <body name="support_link6" quat="1 1 0 0" gravcomp="1">
+                  <inertial mass="1.666555" pos="6.0149e-2 -1.4117e-2 -1.0517e-2" fullinertia="1.964e-3 4.354e-3 5.433e-3 1.09e-4 -1.158e-3 3.41e-4" />
+                  <joint name="support_joint6" range="-0.0175 3.7525" />
+                  <geom mesh="link6_0" material="off_white" class="visual" />
+                  <geom mesh="link6_1" material="white" class="visual" />
+                  <geom mesh="link6_2" material="black" class="visual" />
+                  <geom mesh="link6_3" material="white" class="visual" />
+                  <geom mesh="link6_4" material="white" class="visual" />
+                  <geom mesh="link6_5" material="white" class="visual" />
+                  <geom mesh="link6_6" material="white" class="visual" />
+                  <geom mesh="link6_7" material="light_blue" class="visual" />
+                  <geom mesh="link6_8" material="light_blue" class="visual" />
+                  <geom mesh="link6_9" material="black" class="visual" />
+                  <geom mesh="link6_10" material="black" class="visual" />
+                  <geom mesh="link6_11" material="white" class="visual" />
+                  <geom mesh="link6_12" material="green" class="visual" />
+                  <geom mesh="link6_13" material="white" class="visual" />
+                  <geom mesh="link6_14" material="black" class="visual" />
+                  <geom mesh="link6_15" material="black" class="visual" />
+                  <geom mesh="link6_16" material="white" class="visual" />
+                  <geom mesh="link6_c" class="collision" />
+                  <body name="support_link7" pos="0.088 0 0" quat="1 1 0 0" gravcomp="1">
+                    <inertial mass="7.35522e-01" pos="1.0517e-2 -4.252e-3 6.1597e-2" fullinertia="1.2516e-2 1.0027e-2 4.815e-3 -4.28e-4 -1.196e-3 -7.41e-4" />
+                    <joint name="support_joint7" />
+                    <geom mesh="link7_0" material="white" class="visual" />
+                    <geom mesh="link7_1" material="black" class="visual" />
+                    <geom mesh="link7_2" material="black" class="visual" />
+                    <geom mesh="link7_3" material="black" class="visual" />
+                    <geom mesh="link7_4" material="black" class="visual" />
+                    <geom mesh="link7_5" material="black" class="visual" />
+                    <geom mesh="link7_6" material="black" class="visual" />
+                    <geom mesh="link7_7" material="white" class="visual" />
+                    <geom mesh="link7_c" class="collision" />
+                    <body name="support_hand" pos="0 0 0.107" quat="0.9238795 0 0 -0.3826834" gravcomp="1">
+                      <inertial mass="0.73" pos="-0.01 0 0.03" diaginertia="0.001 0.0025 0.0017" />
+                      <geom mesh="hand_0" material="off_white" class="visual" />
+                      <geom mesh="hand_1" material="black" class="visual" />
+                      <geom mesh="hand_2" material="black" class="visual" />
+                      <geom mesh="hand_3" material="white" class="visual" />
+                      <geom mesh="hand_4" material="off_white" class="visual" />
+                      <geom mesh="hand_c" class="collision" />
+                      <body name="support_left_finger" pos="0 0 0.0584" gravcomp="1">
+                        <inertial mass="0.015" pos="0 0 0" diaginertia="2.375e-6 2.375e-6 7.5e-7" />
+                        <joint name="support_finger_joint1" class="finger" />
+                        <geom mesh="finger_0" material="off_white" class="visual" />
+                        <geom mesh="finger_1" material="black" class="visual" />
+                        <geom mesh="finger_0" class="collision" name="support_left_pad2" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_1" name="support_left_pad3" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_2" name="support_left_pad4" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_3" name="support_left_pad5" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_4" name="support_left_pad6" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_5" name="support_left_pad7" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                      <geom name="support_left_liner" type="box" size="0.0047 0.00115 0.0012" pos="0 -0.00065 0.0446" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /><geom name="support_left_lip" type="box" size="0.0047 0.00064 0.0003" pos="0 -0.00234 0.045075" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /><geom name="support_left_cap" type="box" size="0.0047 0.00064 0.0003" pos="0 -0.00234 0.044125" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /></body>
+                      <body name="support_right_finger" pos="0 0 0.0584" quat="0 0 0 1" gravcomp="1">
+                        <inertial mass="0.015" pos="0 0 0" diaginertia="2.375e-6 2.375e-6 7.5e-7" />
+                        <joint name="support_finger_joint2" class="finger" />
+                        <geom mesh="finger_0" material="off_white" class="visual" />
+                        <geom mesh="finger_1" material="black" class="visual" />
+                        <geom mesh="finger_0" class="collision" name="support_right_pad2" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_1" name="support_right_pad3" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_2" name="support_right_pad4" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_3" name="support_right_pad5" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_4" name="support_right_pad6" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                        <geom class="fingertip_pad_collision_5" name="support_right_pad7" friction="1.8 .001 .0001" solref=".003 1" solimp=".96 .997 .0002" priority="2" contype="4" conaffinity="1" />
+                      <geom name="support_right_liner" type="box" size="0.0047 0.00115 0.0012" pos="0 -0.00065 0.0446" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /><geom name="support_right_lip" type="box" size="0.0047 0.00064 0.0003" pos="0 -0.00234 0.045075" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /><geom name="support_right_cap" type="box" size="0.0047 0.00064 0.0003" pos="0 -0.00234 0.044125" rgba=".32 .20 .53 1" friction="1. .0001 .00001" solref=".0021 1" solimp=".985 .999 .000030" mass="0" contype="8" conaffinity="3" priority="2" /></body>
+                    <site name="support_tcp" size=".001" rgba="0 0 0 0" pos="0 0 0.103" /></body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  <body name="lead_link0" childclass="panda" gravcomp="1" pos="0.21 0.46 0" quat="0.707106781187 0 0 -0.707106781187">
+      <inertial mass="0.629769" pos="-0.041018 -0.00014 0.049974" fullinertia="0.00315 0.00388 0.004285 8.2904e-7 0.00015 8.2299e-6" />
+      <geom mesh="link0_0" material="off_white" class="visual" />
+      <geom mesh="link0_1" material="black" class="visual" />
+      <geom mesh="link0_2" material="off_white" class="visual" />
+      <geom mesh="link0_3" material="black" class="visual" />
+      <geom mesh="link0_4" material="off_white" class="visual" />
+      <geom mesh="link0_5" material="black" class="visual" />
+      <geom mesh="link0_7" material="white" class="visual" />
+      <geom mesh="link0_8" material="white" class="visual" />
+      <geom mesh="link0_9" material="black" class="visual" />
+      <geom mesh="link0_10" material="off_white" class="visual" />
+      <geom mesh="link0_11" material="white" class="visual" />
+      <geom mesh="link0_c" class="collision" />
+      <body name="lead_link1" pos="0 0 0.333" gravcomp="1">
+        <inertial mass="4.970684" pos="0.003875 0.002081 -0.04762" fullinertia="0.70337 0.70661 0.0091170 -0.00013900 0.0067720 0.019169" />
+        <joint name="lead_joint1" />
+        <geom material="white" mesh="link1" class="visual" />
+        <geom mesh="link1_c" class="collision" />
+        <body name="lead_link2" quat="1 -1 0 0" gravcomp="1">
+          <inertial mass="0.646926" pos="-0.003141 -0.02872 0.003495" fullinertia="0.0079620 2.8110e-2 2.5995e-2 -3.925e-3 1.0254e-2 7.04e-4" />
+          <joint name="lead_joint2" range="-1.7628 1.7628" />
+          <geom material="white" mesh="link2" class="visual" />
+          <geom mesh="link2_c" class="collision" />
+          <body name="lead_link3" pos="0 -0.316 0" quat="1 1 0 0" gravcomp="1">
+            <joint name="lead_joint3" />
+            <inertial mass="3.228604" pos="2.7518e-2 3.9252e-2 -6.6502e-2" fullinertia="3.7242e-2 3.6155e-2 1.083e-2 -4.761e-3 -1.1396e-2 -1.2805e-2" />
+            <geom mesh="link3_0" material="white" class="visual" />
+            <geom mesh="link3_1" material="white" class="visual" />
+            <geom mesh="link3_2" material="white" class="visual" />
+            <geom mesh="link3_3" material="black" class="visual" />
+            <geom mesh="link3_c" class="collision" />
+            <body name="lead_link4" pos="0.0825 0 0" quat="1 1 0 0" gravcomp="1">
+              <inertial mass="3.587895" pos="-5.317e-2 1.04419e-1 2.7454e-2" fullinertia="2.5853e-2 1.9552e-2 2.8323e-2 7.796e-3 -1.332e-3 8.641e-3" />
+              <joint name="lead_joint4" range="-3.0718 -0.0698" />
+              <geom mesh="link4_0" material="white" class="visual" />
+              <geom mesh="link4_1" material="white" class="visual" />
+              <geom mesh="link4_2" material="black" class="visual" />
+              <geom mesh="link4_3" material="white" class="visual" />
+              <geom mesh="link4_c" class="collision" />
+              <body name="lead_link5" pos="-0.0825 0.384 0" quat="1 -1 0 0" gravcomp="1">
+                <inertial mass="1.225946" pos="-1.1953e-2 4.1065e-2 -3.8437e-2" fullinertia="3.5549e-2 2.9474e-2 8.627e-3 -2.117e-3 -4.037e-3 2.29e-4" />
+                <joint name="lead_joint5" />
+                <geom mesh="link5_0" material="black" class="visual" />
+                <geom mesh="link5_1" material="white" class="visual" />
+                <geom mesh="link5_2" material="white" class="visual" />
+                <geom mesh="link5_c0" class="collision" />
+                <geom mesh="link5_c1" class="collision" />
+                <geom mesh="link5_c2" class="collision" />
+                <body name="lead_link6" quat="1 1 0 0" gravcomp="1">
+                  <inertial mass="1.666555" pos="6.0149e-2 -1.4117e-2 -1.0517e-2" fullinertia="1.964e-3 4.354e-3 5.433e-3 1.09e-4 -1.158e-3 3.41e-4" />
+                  <joint name="lead_joint6" range="-0.0175 3.7525" />
+                  <geom mesh="link6_0" material="off_white" class="visual" />
+                  <geom mesh="link6_1" material="white" class="visual" />
+                  <geom mesh="link6_2" material="black" class="visual" />
+                  <geom mesh="link6_3" material="white" class="visual" />
+                  <geom mesh="link6_4" material="white" class="visual" />
+                  <geom mesh="link6_5" material="white" class="visual" />
+                  <geom mesh="link6_6" material="white" class="visual" />
+                  <geom mesh="link6_7" material="light_blue" class="visual" />
+                  <geom mesh="link6_8" material="light_blue" class="visual" />
+                  <geom mesh="link6_9" material="black" class="visual" />
+                  <geom mesh="link6_10" material="black" class="visual" />
+                  <geom mesh="link6_11" material="white" class="visual" />
+                  <geom mesh="link6_12" material="green" class="visual" />
+                  <geom mesh="link6_13" material="white" class="visual" />
+                  <geom mesh="link6_14" material="black" class="visual" />
+                  <geom mesh="link6_15" material="black" class="visual" />
+                  <geom mesh="link6_16" material="white" class="visual" />
+                  <geom mesh="link6_c" class="collision" />
+                  <body name="lead_link7" pos="0.088 0 0" quat="1 1 0 0" gravcomp="1">
+                    <inertial mass="7.35522e-01" pos="1.0517e-2 -4.252e-3 6.1597e-2" fullinertia="1.2516e-2 1.0027e-2 4.815e-3 -4.28e-4 -1.196e-3 -7.41e-4" />
+                    <joint name="lead_joint7" />
+                    <geom mesh="link7_0" material="white" class="visual" />
+                    <geom mesh="link7_1" material="black" class="visual" />
+                    <geom mesh="link7_2" material="black" class="visual" />
+                    <geom mesh="link7_3" material="black" class="visual" />
+                    <geom mesh="link7_4" material="black" class="visual" />
+                    <geom mesh="link7_5" material="black" class="visual" />
+                    <geom mesh="link7_6" material="black" class="visual" />
+                    <geom mesh="link7_7" material="white" class="visual" />
+                    <geom mesh="link7_c" class="collision" />
+                    <body name="lead_hand" pos="0 0 0.107" quat="0.9238795 0 0 -0.3826834" gravcomp="1">
+                      <geom name="flange" type="cylinder" size=".031 .009" pos="0 0 .009" density="2700" rgba=".37 .36 .43 1" /><geom name="dorsal_plate" type="box" size="0.044 0.033 0.002" pos="0 0 0.019" rgba=".4 .4 .44 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" density="2700" /><body name="palm" quat="0.5 0.5 -0.5 0.5" childclass="al_allegro_right" gravcomp="1" pos="0 -0.048 0.05">
+      
+      <geom class="al_palm_visual" mesh="base_link" />
+      <geom class="al_palm_collision" />
+      
+      <body name="ff_base" pos="0 0.0435 -0.001542" quat="0.999048 -0.0436194 0 0" gravcomp="1">
+        <joint name="ffj0" class="al_base" />
+        <geom class="al_base_visual" />
+        <geom class="al_base_collision" />
+        <body name="ff_proximal" pos="0 0 0.0164" gravcomp="1">
+          <joint name="ffj1" class="al_proximal" />
+          <geom class="al_proximal_visual" />
+          <geom class="al_proximal_collision" />
+          <body name="ff_medial" pos="0 0 0.054" gravcomp="1">
+            <joint name="ffj2" class="al_medial" />
+            <geom class="al_medial_visual" />
+            <geom class="al_medial_collision" />
+            <body name="ff_distal" pos="0 0 0.0384" gravcomp="1">
+              <joint name="ffj3" class="al_distal" />
+              <geom class="al_distal_visual" />
+              <geom class="al_distal_collision" />
+              <body name="ff_tip" gravcomp="1">
+                <geom class="al_fingertip_visual" />
+                <geom class="al_fingertip_collision" />
+              <geom name="ff_shank" type="capsule" fromto="-0.00236460940323 0.00138048241276 0.0390358226041 -0.00570475461871 0.00366736147405 0.0556075993183" size="0.00185" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="ff_neck" type="capsule" fromto="-0.00570475461871 0.00366736147405 0.0556075993183 -0.007372974293 0.00428301781148 0.0601463778315" size="0.0010500000000000002" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="ff_jaw" type="box" size="0.004 0.00095 0.0018" pos="-0.00749228276545 0.00428738261154 0.0601927074864" rgba=".59 .59 .65 1" friction=".46 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="-0.135836670831 0.700597280265 -0.662003971804 0.229047137196" density="2700" contype="32" conaffinity="63" priority="3" /><geom name="ff_liner" type="box" size="0.004 0.00051 0.00065" pos="-0.00677105560893 0.00453890137095 0.0618622791987" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="-0.135836670831 0.700597280265 -0.662003971804 0.229047137196" density="1120" contype="32" conaffinity="63" priority="3" /><geom name="ff_lip" type="box" size="0.004 0.00064 0.00017" pos="-0.0060240310915 0.00466909060055 0.0626772670114" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="-0.135836670831 0.700597280265 -0.662003971804 0.229047137196" density="1120" contype="32" conaffinity="63" priority="3" /><geom name="ff_cap" type="box" size="0.004 0.00064 0.00017" pos="-0.00568349495641 0.00459230049567 0.0620937103128" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="-0.135836670831 0.700597280265 -0.662003971804 0.229047137196" density="1120" contype="32" conaffinity="63" priority="3" /><site name="ff_tcp" pos="-0.00762777226848 0.0044531690734 0.0613736213036" size=".0001" rgba="0 0 0 0" /></body>
+            </body>
+          </body>
+        </body>
+      </body>
+      
+      <body name="mf_base" pos="0 0 0.0007" gravcomp="1">
+        <joint name="mfj0" class="al_base" />
+        <geom class="al_base_visual" />
+        <geom class="al_base_collision" />
+        <body name="mf_proximal" pos="0 0 0.0164" gravcomp="1">
+          <joint name="mfj1" class="al_proximal" />
+          <geom class="al_proximal_visual" />
+          <geom class="al_proximal_collision" />
+          <body name="mf_medial" pos="0 0 0.054" gravcomp="1">
+            <joint name="mfj2" class="al_medial" />
+            <geom class="al_medial_visual" />
+            <geom class="al_medial_collision" />
+            <body name="mf_distal" pos="0 0 0.0384" gravcomp="1">
+              <joint name="mfj3" class="al_distal" />
+              <geom class="al_distal_visual" />
+              <geom class="al_distal_collision" />
+              <body name="mf_tip" gravcomp="1">
+                <geom class="al_fingertip_visual" />
+                <geom class="al_fingertip_collision" />
+              <geom name="mf_shank" type="capsule" fromto="-0.00473755131116 2.82200099252e-05 0.0366521115521 -0.0113429281698 6.50059227356e-05 0.0475501889146" size="0.00165" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="stylus" type="capsule" fromto="-0.0113429281698 6.50059227356e-05 0.0475501889146 -0.0137117038254 7.91159276982e-05 0.0513762446907" size="0.00063" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="blade" type="capsule" fromto="-0.0137117038254 7.91159276982e-05 0.0513762446907 -0.0150276903007 8.69548193441e-05 0.0535018312329" size="0.00025" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="roller" type="capsule" fromto="-0.00979872170185 8.69548193441e-05 0.0567391738765 -0.0202566588995 8.69548193441e-05 0.0502644885892" size="0.00033" density="1250" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".37 .21 .61 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><site name="mf_tcp" pos="-0.0150276903007 8.69548193441e-05 0.0535018312329" size=".0001" rgba="0 0 0 0" /></body>
+            </body>
+          </body>
+        </body>
+      </body>
+      
+      <body name="rf_base" pos="0 -0.0435 -0.001542" quat="0.999048 0.0436194 0 0" gravcomp="1">
+        <joint name="rfj0" class="al_base" />
+        <geom class="al_base_visual" />
+        <geom class="al_base_collision" />
+        <body name="rf_proximal" pos="0 0 0.0164" gravcomp="1">
+          <joint name="rfj1" class="al_proximal" />
+          <geom class="al_proximal_visual" />
+          <geom class="al_proximal_collision" />
+          <body name="rf_medial" pos="0 0 0.054" gravcomp="1">
+            <joint name="rfj2" class="al_medial" />
+            <geom class="al_medial_visual" />
+            <geom class="al_medial_collision" />
+            <body name="rf_distal" pos="0 0 0.0384" gravcomp="1">
+              <joint name="rfj3" class="al_distal" />
+              <geom class="al_distal_visual" />
+              <geom class="al_distal_collision" />
+              <body name="rf_tip" gravcomp="1">
+                <geom class="al_fingertip_visual" />
+                <geom class="al_fingertip_collision" />
+              <geom name="rf_stem" type="capsule" size="0.00145" fromto="-0.00430853889743 -2.20336972399e-18 0.036901676567 -0.0181060096788 0.00169353098015 0.0625151473347" density="2700" contype="32" conaffinity="63" rgba=".53 .5 .56 1" solref=".0014 1" solimp=".98 .999 .00002" /><geom name="rf_taper" type="capsule" size="0.00063" fromto="-0.0181060096788 0.00169353098015 0.0625151473347 -0.0200209158555 0.00169353098015 0.0660270035867" density="2700" contype="32" conaffinity="63" rgba=".53 .5 .56 1" solref=".0014 1" solimp=".98 .999 .00002" /><geom name="rf_pin" type="capsule" size="0.00025" fromto="-0.0200209158555 0.00169353098015 0.0660270035867 -0.0208778363695 0.00169353098015 0.0675985592594" density="2700" contype="32" conaffinity="63" rgba=".53 .5 .56 1" solref=".0014 1" solimp=".98 .999 .00002" /><geom name="rf_nail" type="box" size="0.00098 0.00485 8.5e-05" pos="-0.021041115056 0.000876651330902 0.0677487182059" rgba=".61 .58 .65 1" friction=".28 .00001 .000001" solref=".0012 1" solimp=".987 .999 .000015" density="7800" quat="0.182120890586 -0.654654226833 0.714429754972 -0.166883042016" contype="32" conaffinity="63" priority="3" /><site name="rf_tcp" pos="-0.0211084523471 -1.9598636589e-18 0.0677120012717" size=".0001" rgba="0 0 0 0" /></body>
+            </body>
+          </body>
+        </body>
+      </body>
+      
+      <body name="th_base" pos="-0.0182 0.019333 -0.045987" quat="0.477714 -0.521334 -0.521334 -0.477714" gravcomp="1">
+        <joint name="thj0" class="al_thumb_base" />
+        <geom class="al_visual" mesh="link_12.0_right" />
+        <geom class="al_thumb_base_collision" />
+        <body name="th_proximal" pos="-0.027 0.005 0.0399" gravcomp="1">
+          <joint name="thj1" class="al_thumb_proximal" />
+          <geom class="al_visual" mesh="link_13.0" />
+          <geom class="al_thumb_proximal_collision" />
+          <body name="th_medial" pos="0 0 0.0177" gravcomp="1">
+            <joint name="thj2" class="al_thumb_medial" />
+            <geom class="al_visual" mesh="link_14.0" />
+            <geom class="al_thumb_medial_collision" />
+            <body name="th_distal" pos="0 0 0.0514" gravcomp="1">
+              <joint name="thj3" class="al_thumb_distal" />
+              <geom class="al_visual" mesh="link_15.0" />
+              <geom class="al_thumb_distal_collision" />
+              <body name="th_tip" gravcomp="1">
+                <geom class="al_thumbtip_visual" />
+                <geom class="al_thumbtip_collision" />
+              <geom name="th_shank" type="capsule" fromto="-0.00579437864187 0.00185391107756 0.0514688650821 -0.0148649347301 0.00474246220171 0.065694292644" size="0.00185" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="th_neck" type="capsule" fromto="-0.0148649347301 0.00474246220171 0.065694292644 -0.0180119324496 0.00576257586131 0.0692745542929" size="0.0010500000000000002" density="2700" contype="32" conaffinity="63" friction=".42 .00002 .000001" rgba=".52 .51 .57 1" solref=".0012 1" solimp=".98 .999 .00002" priority="3" /><geom name="th_jaw" type="box" size="0.004 0.00095 0.0018" pos="-0.0181333256384 0.00580323751359 0.069271341233" rgba=".59 .59 .65 1" friction=".46 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="0.358421858199 0.728168920545 0.521738639154 0.262854688242" density="2700" contype="32" conaffinity="63" priority="3" /><geom name="th_liner" type="box" size="0.004 0.00051 0.00065" pos="-0.0181258560342 0.00578369963804 0.0711072231673" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="0.358421858199 0.728168920545 0.521738639154 0.262854688242" density="1120" contype="32" conaffinity="63" priority="3" /><geom name="th_lip" type="box" size="0.004 0.00064 0.00017" pos="-0.017777485423 0.00565735394537 0.0721569253551" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="0.358421858199 0.728168920545 0.521738639154 0.262854688242" density="1120" contype="32" conaffinity="63" priority="3" /><geom name="th_cap" type="box" size="0.004 0.00064 0.00017" pos="-0.0172628544228 0.00548891765944 0.0717456053443" rgba=".21 .15 .32 1" friction="1.2 .0001 .00001" solref=".0015 1" solimp=".985 .999 .000025" quat="0.358421858199 0.728168920545 0.521738639154 0.262854688242" density="1120" contype="32" conaffinity="63" priority="3" /><site name="th_tcp" pos="-0.018691544006 0.00598035831472 0.0703189196195" size=".0001" rgba="0 0 0 0" /></body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  <geom name="bench" type="box" size="0.65 0.62 0.035" pos="0 0 -0.036" rgba=".79 .77 .84 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="base_0" type="box" size="0.117 0.119 0.0013" pos="-0.31 -0.47 -0.0014" rgba=".23 .2 .33 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="base_1" type="box" size="0.117 0.119 0.0013" pos="0.21 0.46 -0.0014" rgba=".23 .2 .33 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pick_base" type="box" size="0.108 0.036 0.0195" pos="-0.06 -0.065 0.0185" rgba=".23 .22 .33 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="pick_rail" type="box" size="0.0885 0.0028 0.019475" pos="-0.0665 -0.065 0.057475" rgba=".60 .51 .81 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="pick_stripe-0.145" type="box" size="0.005 0.004 0.0001" pos="-0.145 -0.091 0.0381" rgba=".41 .20 .75 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pick_stripe0.025" type="box" size="0.005 0.004 0.0001" pos="0.025 -0.091 0.0381" rgba=".41 .20 .75 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pick_recess" type="box" size="0.005 0.0028 0.019375" pos="0.03 -0.065 0.057375" rgba=".47 .42 .68 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><body name="socket" pos="0.09 0 0.105"><geom name="pcb_fixture" type="box" size="0.055 0.057 0.05178" pos="0.054 0 -0.0542" rgba=".19 .17 .26 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="pcb" type="box" size="0.055 0.054 0.0008" pos="0.054 0 -0.00162" rgba=".055 .30 .27 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="rest_rail" type="box" size="0.102 0.0026 0.05278" pos="-0.11 0 -0.0532" rgba=".46 .40 .63 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="side-1" type="box" size="0.00295 0.000975 0.001" pos="0.00295 -0.008775 0.00018" rgba=".81 .8 .8 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="ear-1" type="box" size="0.00115 0.0006 8e-05" pos="0.00225 -0.00955 -0.00074" rgba=".59 .58 .55 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="side1" type="box" size="0.00295 0.000975 0.001" pos="0.00295 0.008775 0.00018" rgba=".81 .8 .8 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="ear1" type="box" size="0.00115 0.0006 8e-05" pos="0.00225 0.00955 -0.00074" rgba=".59 .58 .55 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="bed" type="box" size="0.00175 0.0078 0.00028" pos="0.00175 0 -0.00054" rgba=".83 .82 .8 1" friction=".55 .002 .0001" solref=".0030 1" solimp=".9997 .9999 .000015" priority="2" /><geom name="guide" type="box" size="0.0004 0.0078 0.000125" pos="0.0031 0 0.000385" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><geom name="stop" type="box" size="0.0012 0.0078 0.001" pos="0.0047 0 0.00018" rgba=".87 .85 .86 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" /><body name="cover" pos="0.0024 0 0.00043" quat="1 0 0 0"><joint name="cover_hinge" type="hinge" axis="0 1 0" range="0 1.91986217719" armature="0.0000003" damping=".00004" solreflimit=".0021 1" solimplimit=".998 .999 .00005" frictionloss=".000009" /><geom name="actuator_bar" type="box" size="0.00112 0.00774 0.00026" pos="-0.00112 0 5e-05" rgba=".15 .13 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" mass=".00008" contype="16" conaffinity="34" /><body name="shoe" pos="-.00120 0 -.000315"><joint name="shoe_slide" type="slide" axis="0 0 1" range="-.00015 .00032" armature=".0025" damping="5.2" stiffness="3000" /><geom name="pressure_pad" type="box" size="0.0004 0.0074 0.00015" pos="0 0 0" rgba=".33 .24 .19 1" friction=".65 .0001 .00001" solref=".0030 1" solimp=".9996 .9999 .000015" mass=".00005" contype="16" conaffinity="2" priority="2" /></body></body><geom name="pad00" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00725 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal00" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00725 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_00" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00725 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad01" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00675 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal01" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00675 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_01" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00675 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad02" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00625 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal02" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00625 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_02" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00625 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad03" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00575 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal03" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00575 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_03" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00575 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad04" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00525 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal04" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00525 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_04" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00525 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad05" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00475 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal05" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00475 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_05" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00475 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad06" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00425 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal06" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00425 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_06" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00425 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad07" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00375 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal07" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00375 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_07" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00375 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad08" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00325 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal08" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00325 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_08" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00325 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad09" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00275 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal09" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00275 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_09" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00275 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad10" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00225 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal10" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00225 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_10" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00225 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad11" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00175 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal11" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00175 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_11" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00175 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad12" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00125 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal12" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00125 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_12" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00125 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad13" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00075 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal13" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00075 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_13" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00075 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad14" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 -0.00025 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal14" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 -0.00025 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_14" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 -0.00025 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad15" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00025 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal15" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00025 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_15" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00025 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad16" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00075 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal16" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00075 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_16" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00075 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad17" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00125 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal17" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00125 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_17" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00125 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad18" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00175 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal18" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00175 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_18" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00175 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad19" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00225 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal19" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00225 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_19" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00225 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad20" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00275 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal20" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00275 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_20" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00275 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad21" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00325 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal21" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00325 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_21" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00325 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad22" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00375 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal22" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00375 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_22" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00375 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad23" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00425 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal23" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00425 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_23" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00425 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad24" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00475 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal24" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00475 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_24" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00475 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad25" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00525 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal25" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00525 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_25" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00525 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad26" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00575 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal26" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00575 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_26" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00575 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad27" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00625 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal27" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00625 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_27" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00625 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad28" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00675 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal28" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00675 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_28" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00675 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="pad29" type="box" size="0.00065 0.00015 1.8e-05" pos="0.00655 0.00725 -0.000802" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="terminal29" type="box" size="0.00087 9.5e-05 6.2e-05" pos="0.00583 0.00725 -0.000715" rgba=".71 .66 .61 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="trace_29" type="box" size="0.0008 0.00011 1.9e-05" pos="0.008 0.00725 -0.000801" rgba=".045 .40 .38 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip-1_0" type="box" size="0.004 0.006 0.001" pos="0.023 -0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip-1_1" type="box" size="0.004 0.006 0.001" pos="0.035 -0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip-1_2" type="box" size="0.004 0.006 0.001" pos="0.047 -0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip-1_3" type="box" size="0.004 0.006 0.001" pos="0.059 -0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="silk-1" type="box" size="0.039 0.0004 2.5e-05" pos="0.052 -0.042 -0.000795" rgba=".91 .93 .94 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip1_0" type="box" size="0.004 0.006 0.001" pos="0.023 0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip1_1" type="box" size="0.004 0.006 0.001" pos="0.035 0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip1_2" type="box" size="0.004 0.006 0.001" pos="0.047 0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="chip1_3" type="box" size="0.004 0.006 0.001" pos="0.059 0.025 0.00018" rgba=".09 .08 .15 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="silk1" type="box" size="0.039 0.0004 2.5e-05" pos="0.052 0.042 -0.000795" rgba=".91 .93 .94 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="fiducial0" type="box" size="0.0017 0.0017 5e-05" pos="0.015 0.019 -0.00077" rgba=".41 .20 .75 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="fiducial1" type="box" size="0.0017 0.0017 5e-05" pos="0.015 -0.019 -0.00077" rgba=".41 .20 .75 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><site name="mouth" size=".0002" pos="0 0 0" rgba="0 0 0 0" /></body><body name="tape00" pos="-0.155 -0.065 0.077"><freejoint name="free_tape" /><geom name="film00" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape01" pos="0.01 0 0"><joint name="bend01" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer01" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film01" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><site name="support_target" size=".0003" pos="0.005 0 0" rgba="0 0 0 0" /><body name="tape02" pos="0.01 0 0"><joint name="bend02" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer02" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film02" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape03" pos="0.01 0 0"><joint name="bend03" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer03" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist03" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film03" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape04" pos="0.01 0 0"><joint name="bend04" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer04" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film04" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape05" pos="0.01 0 0"><joint name="bend05" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer05" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film05" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape06" pos="0.01 0 0"><joint name="bend06" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer06" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist06" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film06" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape07" pos="0.01 0 0"><joint name="bend07" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer07" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film07" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape08" pos="0.01 0 0"><joint name="bend08" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer08" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film08" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape09" pos="0.01 0 0"><joint name="bend09" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer09" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist09" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film09" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape10" pos="0.01 0 0"><joint name="bend10" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer10" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film10" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape11" pos="0.01 0 0"><joint name="bend11" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer11" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film11" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape12" pos="0.01 0 0"><joint name="bend12" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer12" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist12" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film12" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape13" pos="0.01 0 0"><joint name="bend13" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer13" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film13" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape14" pos="0.01 0 0"><joint name="bend14" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer14" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film14" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape15" pos="0.01 0 0"><joint name="bend15" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer15" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist15" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film15" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><site name="lead_target" size=".0003" pos="0.005 0 0" rgba="0 0 0 0" /><body name="tape16" pos="0.01 0 0"><joint name="bend16" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer16" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film16" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape17" pos="0.01 0 0"><joint name="bend17" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer17" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><geom name="film17" type="box" size="0.005 0.00775 5e-05" pos="0.005 0 0" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".000035" contype="2" conaffinity="1" /><body name="tape18" pos="0.01 0 0"><joint name="bend18" type="hinge" axis="0 1 0" damping="0.00012" stiffness="0.012" armature="0.00000008" range="-.65 .65" /><joint name="steer18" type="hinge" axis="0 0 1" damping="0.0004" stiffness="0.07" armature="0.00000008" range="-.65 .65" /><joint name="twist18" type="hinge" axis="1 0 0" damping=".00008" stiffness=".006" armature="0.00000008" range="-.50 .50" /><geom name="film18" type="box" size="0.005 0.00775 0.00015" pos="0.005 0 -0.0001" rgba=".80 .36 .055 1" friction=".45 .0001 .00001" solref=".0022 1" solimp=".990 .999 .000020" mass=".00009" contype="2" conaffinity="1" /><geom name="gold00" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00725 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold01" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00675 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold02" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00625 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold03" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00575 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold04" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00525 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold05" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00475 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold06" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00425 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold07" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00375 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold08" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00325 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold09" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00275 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold10" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00225 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold11" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00175 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold12" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00125 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold13" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00075 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold14" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 -0.00025 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold15" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00025 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold16" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00075 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold17" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00125 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold18" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00175 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold19" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00225 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold20" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00275 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold21" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00325 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold22" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00375 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold23" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00425 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold24" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00475 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold25" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00525 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold26" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00575 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold27" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00625 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold28" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00675 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="gold29" type="box" size="0.00225 0.00015 3e-06" pos="0.00775 0.00725 5.3e-05" rgba=".98 .61 .125 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><geom name="backing" type="box" size="0.005 0.00775 1e-06" pos="0.005 0 -0.000251" rgba=".19 .31 .6 1" friction=".55 .002 .0001" solref=".0022 1" solimp=".990 .999 .000020" contype="0" conaffinity="0" mass="0" group="2" /><site name="tip" pos="0.01 0 -0.0001" size=".00015" rgba="0 0 0 0" /><site name="tip_left" pos="0.01 -0.00775 -0.0001" size=".00015" rgba="0 0 0 0" /><site name="tip_right" pos="0.01 0.00775 -0.0001" size=".00015" rgba="0 0 0 0" /></body></body></body></body></body></body></body></body></body></body></body></body></body></body></body></body></body></body></body><camera name="inspection" pos=".090 -.020 .222" xyaxes="1 0 0 0 1 -.17" fovy="21" /></worldbody><tendon><fixed name="support_split">
+      <joint joint="support_finger_joint1" coef="0.5" />
+      <joint joint="support_finger_joint2" coef="0.5" />
+    </fixed>
+  </tendon><equality><joint joint1="support_finger_joint1" joint2="support_finger_joint2" solimp="0.95 0.99 0.001" solref="0.005 1" />
+  </equality><actuator><general class="panda" name="support_actuator1" joint="support_joint1" gainprm="4500" biasprm="0 -4500 -450" />
+    <general class="panda" name="support_actuator2" joint="support_joint2" gainprm="4500" biasprm="0 -4500 -450" ctrlrange="-1.7628 1.7628" />
+    <general class="panda" name="support_actuator3" joint="support_joint3" gainprm="3500" biasprm="0 -3500 -350" />
+    <general class="panda" name="support_actuator4" joint="support_joint4" gainprm="3500" biasprm="0 -3500 -350" ctrlrange="-3.0718 -0.0698" />
+    <general class="panda" name="support_actuator5" joint="support_joint5" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" />
+    <general class="panda" name="support_actuator6" joint="support_joint6" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" ctrlrange="-0.0175 3.7525" />
+    <general class="panda" name="support_actuator7" joint="support_joint7" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" />
+    
+    <general class="panda" name="support_actuator8" tendon="support_split" forcerange="-23 23" ctrlrange="0 .04" gainprm="1100" biasprm="0 -1100 -21" />
+  <general class="panda" name="lead_actuator1" joint="lead_joint1" gainprm="4500" biasprm="0 -4500 -450" />
+    <general class="panda" name="lead_actuator2" joint="lead_joint2" gainprm="4500" biasprm="0 -4500 -450" ctrlrange="-1.7628 1.7628" />
+    <general class="panda" name="lead_actuator3" joint="lead_joint3" gainprm="3500" biasprm="0 -3500 -350" />
+    <general class="panda" name="lead_actuator4" joint="lead_joint4" gainprm="3500" biasprm="0 -3500 -350" ctrlrange="-3.0718 -0.0698" />
+    <general class="panda" name="lead_actuator5" joint="lead_joint5" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" />
+    <general class="panda" name="lead_actuator6" joint="lead_joint6" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" ctrlrange="-0.0175 3.7525" />
+    <general class="panda" name="lead_actuator7" joint="lead_joint7" gainprm="2000" biasprm="0 -2000 -200" forcerange="-12 12" />
+    
+    <position name="ffa0" joint="ffj0" class="al_base" />
+    <position name="ffa1" joint="ffj1" class="al_proximal" />
+    <position name="ffa2" joint="ffj2" class="al_medial" />
+    <position name="ffa3" joint="ffj3" class="al_distal" />
+    <position name="mfa0" joint="mfj0" class="al_base" />
+    <position name="mfa1" joint="mfj1" class="al_proximal" />
+    <position name="mfa2" joint="mfj2" class="al_medial" />
+    <position name="mfa3" joint="mfj3" class="al_distal" />
+    <position name="rfa0" joint="rfj0" class="al_base" />
+    <position name="rfa1" joint="rfj1" class="al_proximal" />
+    <position name="rfa2" joint="rfj2" class="al_medial" />
+    <position name="rfa3" joint="rfj3" class="al_distal" />
+    <position name="tha0" joint="thj0" class="al_thumb_base" />
+    <position name="tha1" joint="thj1" class="al_thumb_proximal" />
+    <position name="tha2" joint="thj2" class="al_thumb_medial" />
+    <position name="tha3" joint="thj3" class="al_thumb_distal" />
+  </actuator><contact><exclude body1="support_link0" body2="support_link1" />
+  <exclude body1="lead_link0" body2="lead_link1" />
+  <exclude body1="palm" body2="ff_base" />
+    <exclude body1="palm" body2="mf_base" />
+    <exclude body1="palm" body2="rf_base" />
+    <exclude body1="palm" body2="th_base" />
+    <exclude body1="palm" body2="th_proximal" />
+  </contact></mujoco>

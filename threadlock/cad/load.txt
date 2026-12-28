@@ -1,0 +1,2 @@
+payload including mount kg 1.4120076572536422 CoM in mount mm [ -0.1659997  -25.19160908  56.08418581] static transverse moment Nm 0.34895658349298075
+tool files ['ff_tip.scad', 'th_tip.scad', 'mf_tip.scad', 'rf_tip.scad', 'lead_hand.scad']

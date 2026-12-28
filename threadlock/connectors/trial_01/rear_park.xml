@@ -1,0 +1,22 @@
+<mujoco model="THREADLOCK rear park">
+    <compiler angle="radian" autolimits="true"/>
+    <option timestep="5e-05" gravity="0 0 0" integrator="implicitfast" cone="elliptic" iterations="60" tolerance="1e-11"/>
+    <visual><map znear=".005"/></visual>
+    <default><geom friction=".10 .000001 .0000001" condim="3" solref=".00032 1" solimp=".97 .995 .00001"/>
+    <joint solreflimit=".00032 1" solimplimit=".97 .995 .00001"/></default>
+    <worldbody><geom name="base" type="box" pos="0.0019 0 6e-05" size="0.0019 0.0085 6e-05" rgba=".11 .21 .26 1" contype="0" conaffinity="0"/><geom name="shell-1" type="box" pos="0.0019 -0.00831 0.0005" size="0.0019 0.00019 0.0005" rgba=".23 .31 .32 1" contype="0" conaffinity="0"/><geom name="shell1" type="box" pos="0.0019 0.00831 0.0005" size="0.0019 0.00019 0.0005" rgba=".23 .31 .32 1" contype="0" conaffinity="0"/><geom name="seat" type="box" pos="0.00333 0 0.00035" size="7e-05 0.0079 0.0002" rgba=".12 .2 .23 1" /><body name="coupon" pos="0.00325 0 0.00035"><inertial pos="0 0 0" mass="0.0003" diaginertia="1e-08 1e-08 1e-08"/>
+        <joint name="feed" type="slide" axis="1 0 0" damping="0.4" range="-.004 .0002"/>
+        <geom name="film" type="box" pos="-0.006 0 0" size="0.006 0.00775 0.00015" rgba=".78 .51 .19 1" /></body>
+        <site name="anchor" pos="0.00134 0 -0.00026" size=".000055"/>
+        <body name="lid" pos="0.00234 0 0.00074"><inertial pos="0 0 0" mass="0.00011" diaginertia="1.1e-09 1.1e-09 1.1e-09"/>
+        <joint name="turn" type="hinge" axis="0 1 0" range="0 1.570796327" damping="0.00000054" armature="1e-9"/>
+        <site name="moving" pos="0 0 0.0009" size=".000055"/>
+        <geom name="rear_flap" type="box" pos="0 0 0.0007" size="9.5e-05 0.0076 0.0007" rgba=".18 .32 .36 1" />
+        <geom name="cam" type="box" pos="0.000168 0 0.00048" size="8.2e-05 0.00735 0.000135" rgba=".3 .51 .58 1" />
+        </body>
+        <body name="stage" pos="0.0015 0 0.00178"><inertial pos="0 0 0" mass="0.001" diaginertia="1e-08 1e-08 1e-08"/>
+        <joint name="axis0" type="slide" axis="1 0 0"/>
+        <joint name="axis1" type="slide" axis="0 0 1"/>
+        <geom type="capsule" name="roller" fromto="0 -0.0044 0 0 0.0044 0" size=".00023" rgba=".45 .67 .8 1"/>
+        </body></worldbody><tendon><spatial name="toggle" stiffness="55" springlength=".0014" width=".00003">
+        <site site="anchor"/><site site="moving"/></spatial></tendon><actuator><position name="stage0" joint="axis0" kp="3800" kv="3.5" forcerange="-.4 .4"/><position name="stage1" joint="axis1" kp="3800" kv="3.5" forcerange="-.4 .4"/></actuator></mujoco>

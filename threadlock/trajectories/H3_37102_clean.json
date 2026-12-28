@@ -1,0 +1,73 @@
+{
+  "seed": 37102,
+  "cut": false,
+  "open_read": 103.38320530678078,
+  "attempts": [
+    {
+      "t": 9.139999999999679,
+      "obs": [
+        3.5272197191414296,
+        3.4952961478162177
+      ],
+      "actual_mm": 3.5150274209930776,
+      "accept": true
+    }
+  ],
+  "passed": 1,
+  "reason": "pass",
+  "post": [
+    3.4895583103307555,
+    3.499210603949729
+  ],
+  "score": {
+    "seed": 37102,
+    "family": "base",
+    "mode": "fixed",
+    "variant": "ring",
+    "opening": 0,
+    "dt": 0.0005,
+    "scale": 1.0,
+    "passed": 1,
+    "reason": "pass",
+    "gate": 1,
+    "held": 1,
+    "geometry": 1,
+    "lock": 1,
+    "released": 1,
+    "proof": 1,
+    "physical": 1,
+    "driven": 1,
+    "held_mm": 3.5150274209930776,
+    "end_mm": 3.499677432607637,
+    "deep_mm": 3.5064052855607737,
+    "min_mm": 3.499677432607637,
+    "min_clearance_um": -1.2256020021133573,
+    "backslide_mm": 0.01726545382696454,
+    "max_angle_deg": 0.0008720098001499801,
+    "pressure_N": 0.2163360322735473,
+    "min_pull_N": 0.049993328622980296,
+    "max_jaw_N": 0.0,
+    "peak_tool_N": 1.401756068511047,
+    "peak_grip_N": 1.8803605490326953,
+    "cover_work_mJ": 0.7986541506458291,
+    "spring_work_mJ": 0.001956035897898731,
+    "damping_work_mJ": -0.7544943366913105,
+    "peak_torque_mNm": 1.6982615849580935,
+    "arm_work_J": 3.573663857302293,
+    "jaw_roller_ms": 270,
+    "shoe_jaw_ms": 220,
+    "peak_asymmetry_N": 1.401756068511047,
+    "peak_any_um": 42.23402313053746,
+    "peak_socket_um": 18.441226844499585,
+    "max_free_socket_um": 3.777438295242993,
+    "min_dense_pressure_N": 0.21633576106863397,
+    "robot_contacts": 0,
+    "max_limit": 0.0,
+    "seconds": 12.470000000003749,
+    "electric": "unmeasured"
+  },
+  "open_mJ": 0.2536776224432902,
+  "close_mJ": 0.544976528202539,
+  "sha256": "9adfccf4fbf18d511c5a8745f5c18f9ced79075995c5f86e7e1043fb6ba7f1e5",
+  "protocol": "47316a7402bb89d6c651e9c6d80051a60c1f4220ac8eecfead4b6d6fc5a1b983"
+}

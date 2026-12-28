@@ -1,0 +1,58 @@
+{
+  "kind": "Synthesized mechanical sound design. No recordings or music. Motion and timing derived from H02.",
+  "sample_rate": 48000,
+  "channels": 2,
+  "samples_per_channel": 1536000,
+  "cues": [
+    {
+      "cue": "hook engagement",
+      "physics_s": 0.451,
+      "movie_s": 4.907407,
+      "frame": 119
+    },
+    {
+      "cue": "opening over centre",
+      "physics_s": 0.574,
+      "movie_s": 5.42029,
+      "frame": 131
+    },
+    {
+      "cue": "rear grip",
+      "physics_s": 4.09,
+      "movie_s": 11.876042,
+      "frame": 286
+    },
+    {
+      "cue": "finger grip",
+      "physics_s": 4.1,
+      "movie_s": 11.896875,
+      "frame": 287
+    },
+    {
+      "cue": "insertion stop",
+      "physics_s": 8.85,
+      "movie_s": 21.156463,
+      "frame": 509
+    },
+    {
+      "cue": "middle finger",
+      "physics_s": 9.99,
+      "movie_s": 23.645833,
+      "frame": 569
+    },
+    {
+      "cue": "cover loading",
+      "physics_s": 10.388,
+      "movie_s": 25.5,
+      "frame": 613
+    },
+    {
+      "cue": "latch seated",
+      "physics_s": 10.4025,
+      "movie_s": 25.559524,
+      "frame": 614
+    }
+  ],
+  "peak_dBFS": -1.361,
+  "rms_dBFS": -23.171
+}

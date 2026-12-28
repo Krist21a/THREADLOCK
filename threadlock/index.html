@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name=viewport content="width=device-width,initial-scale=1"><title>THREADLOCK · 精密柔性电子装配</title><link rel="stylesheet" href="dashboard/style.css"></head>
+<body><header><nav><a href="#top" class="brand"><i></i>THREADLOCK</a><div><a href="#viewer">灵巧手</a><a href="#evidence">配对实验</a><a href="#film">影片</a><a href="#archive">研究档案</a></div></nav></header>
+<main id="top">
+<section class="hero"><div class="intro"><div class="tag">PRECISION ASSEMBLY　/　研究仿真</div><h1>什么时候<br>可以<span>松手？</span></h1><p>拇指与食指稳住柔性排线，中指推动翻盖。等两只手都离开，再测连接器是否接住了载荷。</p><a class="cta" href="#viewer">回放接触过程　↘</a></div><figure><img src="blender/hero/palm.png" alt="双臂搬运柔性排线的开发场景"><figcaption>01　/　双 Panda 与 Allegro Hand V3　·　开发工位</figcaption></figure></section>
+<section class="rail"><div><strong>15.50 <em>mm</em></strong>排线宽度</div><div><strong>0.30 <em>mm</em></strong>补强端厚度</div><div><strong>16 <em>轴</em></strong>手部独立关节</div><div><strong>0 <em>个</em></strong>盖轴主动执行器</div></section>
+<section id="viewer"><div class="tag">01 　/　KINEMATICS</div><h2>一只手，两项任务</h2><p>拖动模型查看指尖位置，滚轮缩放。每次定位读取 H02 的原始 100 Hz 记录。托轨、相机和手臂在局部视图中隐藏。</p>
+<div class="instrument"><div class="stage"><canvas id="scene" aria-label="可旋转的手与连接器三维模型"></canvas><div id="show"><button id="wide" class="on">全手</button><button id="closeup">翻盖</button><button id="cut">隐藏外壳</button></div><span id="stamp"></span></div>
+<aside><div class="tag">H02　·　已记录轨迹</div><h3 id="phase"></h3><div id="values"></div><small>指衬显示拇、食指较小读数。工具力包含开盖钩或压梁。深度取带端四角的最小值，负值表示尚未入座。</small></aside></div>
+<div class="slider"><button id="go">播放</button><input aria-label="时间轴" type="range" min="0" max="1247" value="1025" id="scrub"><b id="clock"></b></div>
+<div class="tabs" id="stages"><button data-i="60">无名指开盖</button><button data-i="432">夹持</button><button data-i="542">运输</button><button data-i="850">插接</button><button data-i="1019">同手闭盖</button><button data-i="1088">卸载</button><button data-i="1214">回拉</button></div>
+</section>
+<section id="evidence"><div class="tag">02 　/　PAIRED TEST</div><h2>两次都合上了，深度却差了近 2 mm</h2><p>同一插入初态，交换松手与推盖的顺序。拖动曲线游标查看 29010 号场景。图中零点是两条轨迹分开的时刻。</p>
+<div class="plots"><div><div id="legend"></div><canvas id="plot" aria-label="同初态的最浅插深和压条力随时间变化"></canvas><input type="range" min="0" max="333" value="185" id="compare" aria-label="分支后时间"></div><div id="readout"></div></div>
+<div class="table"><table><thead><tr><th>预开盖 · 强回拉</th><th>机械通过</th><th>95% 区间</th><th>回退中位数</th><th>双指与压条同时承载</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note">20 个独立初态，每个分成三支。预设指标下，两种保持策略均为 20/20，未发现按触觉调步优于定时。若另要求所有接触从头到尾穿透均 ≤40 µm，两者均为 2/20。主要超限出现在带尾落上托轨时。</p>
+<details><summary>查看开发消融与反例</summary><div class="table"><table><thead><tr><th>试验文件</th><th>末深度 mm</th><th>撤离后最大盖角 °</th><th>接触功 mJ</th><th>判定</th></tr></thead><tbody id="neg"></tbody></table></div><p>均为开发种子 1。右列显示首先触发的失败项。不同步长、质量和单侧接触分支与主组分开。</p></details></section>
+<section id="film"><div class="tag">03　 /　FIELD NOTES</div><h2>从翻盖前缘到回拉复核</h2><div class="tabs" id="films"><button data-f="B_highlights" class="on">精华</button><button data-f="A_technical">技术报告</button><button data-f="C_replay">连续过程</button><button data-f="D_compare">浅插与重试</button><button data-f="E_audit">物理审计</button><button data-f="F_rework">锁后返修</button></div><video controls preload="metadata" playsinline poster="blender/hero/wide.png" src="media/B_highlights.mp4"></video>
+<a id="frames" href="media/B_highlights.csv">查阅画面与物理样本对应表 ↗</a></section>
+<section><div class="tag">04 　/　LEARNING</div><h2>试拉得到的新信息有用吗？</h2><div class="duo"><div><p>在独立的低阶轴向模型中，保持动作与试拉幅度相同，只屏蔽新增观测。768 组同分布母态中，不合格释放由读数可用时的 12 次升至 76 次。主动试拉也会移动排线。</p><p>三种子残差 PPO 的平均通过率为 70.14%，定时策略为 70.31%。策略训练没有接管全臂，结果不能外推到上面的 3D 任务。</p><a href="learning/README.md">查阅训练曲线与边界 ↗</a></div><figure><img src="blender/hero/entry.png" alt="连接器入口特写"><figcaption>FH12A-30S-0.5SH(55)　/　重建几何</figcaption></figure></div></section>
+<section id="fault"><div class="tag">05　 /　OPTICAL INSPECTION</div>
+<h2>盖子压平了，金手指还露出多少？</h2>
+<p>对照同一工件的两条末帧。利用 30 条触点的节距作标尺，可以从外露长度估计入座程度。这是仿真 RGB 的离线复核，控制器在线使用的是带遮挡与噪声的标记观测。</p>
+<div class="duo"><figure><img loading="lazy" src="perception/P1_29010_fixed.png" alt="闭盖后只露出较短的铜线"><figcaption>先压后松　/　像素估计 3.468 mm</figcaption></figure><figure><img loading="lazy" src="perception/P1_29010_late.png" alt="浅插使露出的铜线明显更长"><figcaption>先松后压　/　像素估计 1.591 mm</figcaption></figure></div>
+<p class="note">本组真实最浅角分别为 3.496 和 1.610 mm。60 个末帧的像素读数平均绝对误差为 0.026 mm，临界深度与实物反光尚待检验。　<a href="perception/README.md">看读数原理 ↗</a></p></section>
+<section><div class="tag">06　 /　RECOVERY &amp; DESIGN</div><h2>如果已经锁错，还能返修吗？</h2>
+<p>故意中断首次进给，再允许浅插件闭盖。撤手后重新量深，后爪复夹，无名指重开，双臂退出排线后再次对准和插接。影片 F 展示 W01 开发例。下表各行使用新样本，统计窗口各自独立。</p>
+<div class="table"><table><thead><tr><th>试验</th><th>机械通过</th><th>重点观察</th><th>逐例</th></tr></thead><tbody>
+<tr><td>H3　闭盖来料</td><td>正常 8/8 · 中断 8/8</td><td>中断均在首次闭盖前拦截并重插</td><td><a href="results/H3.csv">CSV</a></td></tr>
+<tr><td>W2　锁后返修</td><td>4/4</td><td>增加 14.64 s · 全程 ≤40 µm 为 0/4</td><td><a href="results/W2.csv">CSV</a></td></tr>
+<tr><td>W3　分段复夹</td><td>两法各 4/4</td><td>返修段 ≤40 µm 从 0/4 到 4/4 · 全程仍为 0/4</td><td><a href="results/W3.csv">CSV</a></td></tr>
+<tr><td>W4　初次合爪减速与托稳</td><td>3/4</td><td>一件在入口受阻，重插未达深度而停止</td><td><a href="results/W4.csv">CSV</a></td></tr>
+<tr><td>W5　进给前复测</td><td>新样本 4/4</td><td>全程峰值 23.40–25.10 µm · 旧失败单列</td><td><a href="results/W5.csv">CSV</a></td></tr>
+<tr><td>B2　独立压机</td><td>压机与中指各 4/4</td><td>压机峰值中位数更低，0.81 对 1.02 N</td><td><a href="results/B2.csv">CSV</a></td></tr>
+<tr><td>M　加强压梁</td><td>两条路径各 4/4</td><td>补偿 0.22 mm，峰值中位数从 21.03 降至 0.99 N</td><td><a href="results/M.csv">CSV</a></td></tr>
+</tbody></table></div><p class="note">40 µm 是求解器软接触穿透的额外筛查线。峰值与穿透不能直接换算成器件损伤。</p></section>
+<section id="archive"><div class="tag">07　 /　LAB ARCHIVE</div><h2>沿证据回看每个结论</h2><p>这是使用被动锁止代理的 MuJoCo 研究。插深、铰链和压条参数尚未经实物标定，不能判断电气导通、损伤或量产良率。</p>
+<div class="links"><a href="STATUS.md">L0–L10 能力边界</a><a href="research/README.md">论文与专利</a><a href="paper/zh.md">中文研究报告</a><a href="paper/en.md">English report</a><a href="cad/README.md">工具与尺寸</a><a href="protocols/P1.md">冻结协议</a><a href="results/P1.csv">60 条配对记录</a><a href="audit/H02_replay.json">动力复算</a><a href="lessons/README.md">20 节中文实验课</a><a href="hardware/README.md">实物验证台</a><a href="../README.zh-CN.md">项目与复现</a><a href="assets/README.md">比例、来源与授权</a><a href="control/README.md">反力与分层 QP</a><a href="physics/README.md">柔性体校核</a><a href="morphology/README.md">结构参数扫描</a><a href="inspection/README.md">主动复核与误判</a><a href="connectors/README.md">后翻与一步锁止</a><a href="reproducibility/README.md">复现命令</a><a href="audit/l0/README.md">旧版复核</a><a href="cinema/README.md">镜头与可编辑场景</a><a href="media/F_rework.mp4">锁后返修场景</a></div>
+</section><footer>THREADLOCK　/　柔性电子装配研究　　·　　MuJoCo 3.3.7　/　Blender 4.5</footer></main>
+<script src="dashboard/motion.js"></script><script src="dashboard/app.js"></script></body></html>

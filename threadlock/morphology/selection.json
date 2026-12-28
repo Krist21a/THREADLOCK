@@ -1,0 +1,77 @@
+{
+  "anchor": {
+    "F_N": 1.0305980082984052,
+    "arm_mm": 6.13065498338576,
+    "grip_N": 0.5534520723009898,
+    "axial_N": 0.183111495789131,
+    "blade_mm": 2.5,
+    "diameter_mm": 0.5,
+    "radius_mm": 0.33,
+    "pad_mm": 8.0,
+    "rod_mm": 4.5,
+    "span_mm": 12.3
+  },
+  "grid_count": 5184,
+  "front_count": 81,
+  "best_count": 30,
+  "chosen": {
+    "P1_assumed": [
+      2.5,
+      0.5,
+      0.33,
+      2.5,
+      8.0,
+      0.9669163483429243,
+      0.5534520723009898
+    ],
+    "balanced": [
+      1.9,
+      0.95,
+      0.55,
+      70.0,
+      8.0,
+      0.8,
+      0.3
+    ],
+    "light": [
+      2.5,
+      0.8,
+      0.48,
+      70.0,
+      4.0,
+      0.8,
+      0.3
+    ],
+    "stiff": [
+      1.9,
+      0.95,
+      0.55,
+      200.0,
+      8.0,
+      0.8,
+      0.3
+    ]
+  },
+  "test": [
+    [
+      "nominal",
+      2908763,
+      128,
+      false
+    ],
+    [
+      "shift",
+      1740953,
+      128,
+      true
+    ]
+  ],
+  "hashes": {
+    "morphology/screen.py": "9f023e30666ed6912706d7d21fe653cef3c950ddcc0b4b86d21445fa51322cf6",
+    "cad/geometry.csv": "42e9c5b95221952c4800c690415e6456d54aad90e25f8e29754ace87ddeb0c58",
+    "trajectories/P1_29010_fixed.npz": "dcbd4a2ac39e2577792bd30c52c58c0f4aaac013bf0fc130b4d191bf830b82bb",
+    "physics/reactions.csv": "d197dd2dcd1382a09ec037cf36c171b0676378cc45f14c72aee437a711168bea",
+    "morphology/grid.csv": "ad2b94d716321135ea7816d63457cb4d9bfec912254199bf81948a182c5e6389",
+    "morphology/pareto.csv": "6ef5014f4e5571f6f8fb57d3338e19f54b6cac5b0f52d385b84eaa2e6b575491"
+  }
+}

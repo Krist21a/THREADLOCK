@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-28T02:18:33.697289+00:00",
+  "files": {
+    "transfer.py": "70e3c6040d7a5d67f8b5f3424d9885d5d075b827500ceec04ea5236b3cfdbe95",
+    "train.py": "8db51bbde8406065132cb5f45b330b467e5ee68000431cc666b44577c073c1d7",
+    "assess.py": "ce5e304f030e3a07207e81b6124ec1da419471a7ee35f3c87431cb29e053b02a",
+    "protocol.md": "027efe0fe43a30357c39d554415b335c93d56907081141efe82583f208e160a1"
+  },
+  "prior_gap": "4065d77a19322fc26ee8c8bdec869c75eab0bd86f9dde7f016c0bd80cdae9618",
+  "torch": "2.8.0+cu126",
+  "numpy": "1.26.4",
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]"
+}

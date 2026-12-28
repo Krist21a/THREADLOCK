@@ -1,0 +1,13 @@
+{
+  "sha256": "903d39a0c17e51cd5b6e99a04da57b01d027558d6d861bae11a08a8e5bc389fd",
+  "csv_sha256": "73f94fc9b2bbc3fa2b5569784d90fd8c1ff362c6a1011d31142d85f918049618",
+  "trajectory_sha256": "2dc0f69871ddd40f5b27a50f7ac92e3f83f8d3d6276cd371be9b2452f9a3d9f6",
+  "samples": 2757,
+  "nail_mm": 0.1,
+  "selected": 76,
+  "source_links": 77,
+  "decoded": 78,
+  "duration_s": 60.2,
+  "max_pts_error_s": 0.0,
+  "content": "1920x1080 H.264 VFR, silent"
+}

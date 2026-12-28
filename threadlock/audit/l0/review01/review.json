@@ -1,0 +1,8 @@
+{
+  "sha256": "527c7ce0783ffa208fcde205c97bff8ddabd49ffc62bb170787ed20d688e1782",
+  "independent_seeds": 36,
+  "branches": 288,
+  "samples_including_shared_prefixes": 248565,
+  "max_fk_corner_error_mm": 4.618527782440651e-13,
+  "numpy": "2.2.6"
+}

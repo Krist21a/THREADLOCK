@@ -1,63 +1,43 @@
-# Closing the latch
+# THREADLOCK
 
-**When should the gripper let go?**
+**When can a robot let go of a flexible circuit?**
 
-[Interactive study](https://krist21a.github.io/assembly.html) · [中文](README.zh-CN.md) · [Watch the simulation](media/demo.mp4) · [Experiment notes](EXPERIMENTS.md) · [Paired outcomes](evidence/contrasts.txt) · [Sources](THIRD_PARTY_NOTICES.md)
+[Watch the 32 s film](https://raw.githubusercontent.com/Krist21a/THREADLOCK/main/threadlock/cinema/THREADLOCK_G.mp4) · [中文](README.zh-CN.md) · [Paper](threadlock/paper/en.md) · [Trial data](threadlock/results/P1.csv) · [Reproduce](threadlock/reproducibility/README.md)
 
-[![Bimanual assembly](media/cover.jpg)](media/demo.mp4)
+[![Two Panda arms insert a flexible circuit and an Allegro hand closes the connector](media/threadlock.gif)](https://raw.githubusercontent.com/Krist21a/THREADLOCK/main/threadlock/cinema/THREADLOCK_G.mp4)
 
-*MuJoCo · 2 × Panda · 20 s*
+*Accelerated preview. The full film follows a single MuJoCo trial through one continuous Blender camera move. 1080p, 24 fps, variable speed, synthesized mechanical sound. [Silent film](https://raw.githubusercontent.com/Krist21a/THREADLOCK/main/threadlock/cinema/THREADLOCK_G_silent.mp4) · [Editable scene](threadlock/cinema/THREADLOCK_G.blend) · [Frame map](threadlock/cinema/frames.csv)*
 
-Two Panda arms feed a flexible cable into a connector. Under the stronger pull, releasing it before closing the latch lost all twelve trials.
+Two Panda arms share a flexible printed circuit. The ring finger lifts the connector cover. The thumb and index finger hold the cable at the entrance while the middle finger presses the cover shut. After withdrawal, the model tests retention under load.
 
-## Experimental design
+## A closed cover can hide a shallow insertion
 
-Each seed starts with pickup, transport and insertion. Fork the same held state into three release sequences at each of two nominal tail loads. The score includes retention after release. A separate torque-limited fixture drives the lid.
+In trial **29010**, the cover ended near zero degrees in both branches. When the fingers held the circuit through closure, the shallowest corner ended **3.496 mm** inside. Releasing first left it at **1.610 mm**. The cover trapped the circuit in the wrong position.
 
-### 7.5 mN
+| Release order | Mechanical endpoint | Also within 40 µm throughout |
+|---|---:|---:|
+| Close, then unload on a timer | 20 / 20 | 2 / 20 |
+| Close, then unload using pad forces | 20 / 20 | 2 / 20 |
+| Release, then close | 0 / 20 | 0 / 20 |
 
-| Policy | Successes | Rate |
-|:---|---:|---:|
-| Close · timed release | 11 / 12 | 91.7% |
-| Close · force feedback | 10 / 12 | 83.3% |
-| Release first | 0 / 12 | 0.0% |
+Each of 20 matched simulated states branched into all three policies. The extra screen checks numerical penetration at every contact and step. Closing first improved retention in these conditions. Force feedback showed no further gain over timing. The P1 comparison starts with an open cover. The film shows the separate H02 development run. Hardware performance, wear and electrical continuity remain untested.
 
-### 1.5 mN
+[Study protocol](threadlock/protocols/P1.md) · [Per-step audit summary](threadlock/results/P1_audit.csv) · [Failure and rework film](threadlock/media/F_rework.mp4) · [Limits](threadlock/STATUS.md)
 
-| Policy | Successes | Rate |
-|:---|---:|---:|
-| Close · timed release | 10 / 12 | 83.3% |
-| Close · force feedback | 10 / 12 | 83.3% |
-| Release first | 11 / 12 | 91.7% |
+## Run the study
 
-**Interpretation.** The timing baseline matches or beats force feedback under the stronger pull. These data support closing first. The spring load, detent and compression are modeled. Electrical continuity and production tolerances remain untested.
+Use Python 3.12 in a clean environment at the root of this repository.
 
-## Reproduce
-
-Start with a clean copy. These first two checks use only the Python standard library.
-
-~~~bash
+~~~sh
 python -B verify_assets.py
-python -B reproduce.py
+python -m pip install -r threadlock/reproducibility/requirements.txt
+python -B threadlock/reproducibility/verify.py
 ~~~
 
-In an activated Python 3.12 environment, run the deeper checks.
+Open [the film player](threadlock/cinema/index.html) or [the research dashboard](threadlock/index.html) locally after cloning. The player supports frame stepping and synchronized simulation readings. See [the reproduction guide](threadlock/reproducibility/README.md) for the H02 replay and the scope of the published data.
 
-~~~bash
-python -m pip install -r requirements.txt
-python -B reproduce.py --deep
-python -B paired.py
-python -B reproduce.py --deep --all
-~~~
+## Earlier work
 
-Rerun pickup through release in MuJoCo for seed 4600. Check failure labels, three distances within 0.00001 mm and the absence of solver warnings. Add --all for all 12 seeds and 72 branches.
+The [original dual-gripper benchmark](BASELINE.md) used an independent fixture to turn the lid. Its code, [experiment notes](EXPERIMENTS.md), [interactive study](https://krist21a.github.io/assembly.html) and [original revision](https://github.com/Krist21a/THREADLOCK/tree/86785d2f4a6ec37416c5295b70bd986bd7700da5) remain available. The root commands `python -B reproduce.py` and `python -B paired.py` belong to that benchmark.
 
-Successful checks print PASS. Use normal Python mode with assertions enabled. The verified environment is CPython 3.12.3 on Windows x64. The scripts accept local inputs and require no network after dependency installation.
-
-## Evidence
-
-[open_slot](evidence/open_slot.csv) · [release](evidence/release.csv) · [latch](evidence/latch.csv) · [handoff](evidence/handoff.csv)
-
-The standalone contrast report uses 5,000 paired bootstrap draws with random seed 124, grouped by seed. Intervals are descriptive percentile ranges, unadjusted for multiple comparisons. A zero-width bootstrap interval reflects the observed pairs only.
-
-See [experiment notes](EXPERIMENTS.md) for scoring, ablations and the separation between replay and regeneration. See [rights and reuse](LICENSE.md). Use the [citation metadata](CITATION.cff) for attribution.
+[Asset provenance](THIRD_PARTY_NOTICES.md) · [Rights and reuse](LICENSE.md) · [Citation](CITATION.cff)
